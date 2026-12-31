@@ -1,6 +1,6 @@
 # Blue-tongue skink terrarium
 
-A planted, naturalistic home for a blue-tongue skink: **130 × 60 × 80 cm**, black betonplex dressed with walnut, sliding glass in front and a rounded window on the side. The box is drawn so a CNC shop can cut every panel from two sheets, and you can put it together with screws, glue and simple tools.
+A planted, naturalistic home for a blue-tongue skink: **130 × 60 × 80 cm**, black betonplex dressed with walnut, sliding glass in front and a fixed window on the side. The box is drawn so a CNC shop can cut every panel from two sheets, and you can put it together with screws, glue and simple tools.
 
 ![The terrarium in the evening](docs/images/evening.jpg)
 
@@ -18,7 +18,7 @@ A planted, naturalistic home for a blue-tongue skink: **130 × 60 × 80 cm**, bl
 | Inside corners | 27 × 27 mm pine strips, glued and screwed |
 | Cladding | Walnut strips 30 × 10 mm on the front and both sides, 45° corners |
 | Glass | 6 mm tempered: two sliding panes in front, one fixed pane on the left |
-| Side window | 460 × 406 mm opening, corners with a 60 mm radius |
+| Side window | 460 × 406 mm opening, square corners |
 | Height of the front lip | Glass starts 206 mm above the cabinet |
 | Weight | About 65 kg empty, about 220 kg finished |
 
@@ -30,9 +30,9 @@ Pine strips in the inside corners hold the panels together. Almost every screw g
 
 ## The side window
 
-![Square and rounded corners compared](docs/images/window-comparison.jpg)
+![The side window](docs/images/side-window.jpg)
 
-Square corners on the left, the chosen 60 mm radius on the right. Only the opening is rounded. The pane behind it stays a plain rectangle of 490 × 436 mm.
+The opening has square corners, in line with the walnut strips. The pane sits behind it and overlaps the opening by 15 mm all round: 490 × 436 mm. A CNC cutter leaves inside corners slightly round, so finish those four with a sharp chisel or file.
 
 ## Cutting
 

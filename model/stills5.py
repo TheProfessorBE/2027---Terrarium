@@ -23,7 +23,7 @@ if V5==['sizes']:                            # real sizes in the scene, mm
 if not EXP:
     sit(1); sun=light('AREA',-2200,-3200,2600,0,(1,.88,.74),2.2,2.2); sun.rotation_euler=(V3((0,0,350))-V3((-2200,-3200,2600))).to_track_quat('-Z','Y').to_euler(); sun.visible_glossy=False
 for v in V5:
-    if v in('side','corner'):           # the side window; set WR=0 in the environment for square corners
+    if v in('side','corner'):           # the side window; set WR=60 in the environment to see it with rounded corners
         sun.data.energy=0; lamps(room=.62,world=.7); halo(14); S.view_settings.exposure=.5; look((-2750,-420,620),(-450,-10,400),46,16) if v=='side' else look((-1900,-1500,700),(-330,-20,390),40,16)
     elif v in('day','front'): sun.data.energy=0; lamps(room=.62,world=.7); halo(10); S.view_settings.exposure=.5; look((340,-3700,560),(340,0,150),40,16) if v=='front' else look((-1300,-2700,900),(230,0,300),37,16)
     elif v=='evening':

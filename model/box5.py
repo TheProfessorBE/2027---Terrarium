@@ -6,7 +6,7 @@ Z0=39; CAB=Z0-T; ZT=CAB+800; B=27                  # underside of the box, cabin
 STR=10; YF=-HD+STR                                 # front boards and sides sit 10 back, the walnut strips fill that; mitred at both front corners
 FB=170; ZD=Z0+T+FB; ZC=ZT-T-FB                     # front boards 170 high; glass opening between them
 XL,XR,YA,YB=-HL+STR+T,HL-STR-T,YF+T,HD-T               # inside faces: left XL, right XR, front YA, back YB
-WY0,WY1,LAP,WR=-225,235,15,60                      # left window opening, glass overlap, corner radius of the opening
+WY0,WY1,LAP,WR=-225,235,15,0                       # left window opening, glass overlap, corner radius of the opening (0 = square)
 FAN=(-497.5,592.5,80); CABLE=((470,750,25.5),(520,750,25.5)); AIR=[(-205,289,80),(-95,289,80),(15,289,80)]
 # holes the CNC shop drills right through, all 4.5: screws for the walnut strips (from behind), the top (from above), the base (from below), the fan
 DH=4.5; WZ=(25,65,105,145); WXF=(60,285,510,734,959,1184); WXS=(75,290,515)     # heights above a front board's lower edge; along the front board; from the side panel's front edge

@@ -2,7 +2,7 @@
 
 This is the version to build. Everything below the line "Older versions" is kept for reference only. Sizes live in `model/box5.py`, which also checks that no parts overlap. `build-plan/plan5.py` and `guide5.py` make the documents, `model/stills5.py` and `film5.py` the pictures and film.
 
-- Side window: opening 460 x 406 with corners R 60. The pane behind it stays rectangular, 490 x 436.
+- Side window: opening 460 x 406 with square corners, pane 490 x 436 behind it. Corners with a 60 radius were tried and rejected (`WR` in `box5.py`).
 - CNC files: `build-plan/cnc5.py` writes `build-plan/cnc/` (two nested sheets, one DXF per part, drawings). Zip that folder as `terrarium-cnc.zip` after each change.
 - Shell: 18 mm betonplex, no insulation, two sheets of 2500 x 1250. Inside 1244 x 554, floor 0.69 m2.
 - Inside corners: 27 x 27 pine strips, glued, screwed and painted black.
