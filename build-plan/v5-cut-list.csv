@@ -1,0 +1,22 @@
+﻿Material,Part,Where,Qty,Length mm,Width mm,Thickness mm
+betonplex,Bottom,bottom,1,1300,600,18
+betonplex,Top,top,1,1300,600,18
+betonplex,Left side,left,1,746,590,18
+betonplex,Right side,right,1,746,590,18
+betonplex,Back,back,1,1244,746,18
+betonplex,Front board,front,2,1244,170,18
+betonplex,"Base, long",base,2,1180,100,18
+betonplex,"Base, cross",base,3,280,100,18
+betonplex,Glass rest,left,1,490,20,18
+strip 27,Long,floor,2,1244,27,27
+strip 27,Short,floor,2,500,27,27
+strip 27,Long,top,2,1244,27,27
+strip 27,Short,top,2,500,27,27
+strip 27,Back corner,upright,2,692,27,27
+strip 27,Front corner,upright,4,143,27,27
+walnut,Walnut strip,front,8,1300,30,10
+walnut,Walnut strip,left,8,600,30,10
+walnut,Walnut strip,right,8,600,30,10
+calcium silicate,Heat plate,top,1,892,494,6
+glass,Front pane,glass,2,642,392,6
+glass,Left pane,left,1,490,436,6

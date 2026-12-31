@@ -1,0 +1,9 @@
+*.mp4
+*.wav
+*.mp3
+*.blend
+*.blend1
+renders/*.png
+renders/v5/*.png
+film/preview/
+__pycache__/
