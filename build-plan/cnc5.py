@@ -1,6 +1,7 @@
 """Files for the CNC shop: two nested DXF sheets, one DXF per part, a parts list and a PDF. All sizes come from ../model/box5.py through plan5.py.
 Every part is drawn 1:1 in mm with its outside face up; x to the right, y up, origin in the lower-left corner of the part."""
 from plan5 import *
+K,E=12,15; S1,S2=layout(K,E)
 OUT=os.path.join(HERE,'cnc'); N0=Z0+T
 ZS=[z+o for o in(0,ZC-N0) for z in WZ]           # walnut screws in the sides, above the panel's lower edge
 holes=lambda pts:[(x,y,DH) for x,y in pts]

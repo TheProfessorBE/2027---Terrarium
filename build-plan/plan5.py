@@ -3,13 +3,20 @@ import sys,os,csv,html,math,collections
 HERE=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,os.path.join(HERE,'..','model')); sys.dont_write_bytecode=True
 from box5 import *
 assert not check(),check()
-K,E,KS=12,15,4; INK,RUST,BLUE,WOOD,PINE_,BRD='#1d1a17','#a8431f','#1f4fc4','#b9814c','#e2bf8c','#d9cdbd'; f0=lambda v:f'{v:g}' if abs(v-round(v))>.05 else f'{round(v)}'
+K,E,KS=4,5,4; INK,RUST,BLUE,WOOD,PINE_,BRD='#1d1a17','#a8431f','#1f4fc4','#b9814c','#e2bf8c','#d9cdbd'; f0=lambda v:f'{v:g}' if abs(v-round(v))>.05 else f'{round(v)}'
 D=lambda m,n,g=None:next(dims(p) for p in P if p[0]==m and p[1]==n and (g is None or p[2]==g))
 H_=ZT-2*T-Z0; W_=XR-XL; DL=HD-YF
 # ---------- sheets
-S1=[('1 Bottom',E,E,2*HL,2*HD),('2 Top',E,E+2*HD+K,2*HL,2*HD),('3 Left side',E+2*HL+K,E,H_,DL),('4 Right side',E+2*HL+K,E+2*HD+K,H_,DL)]
-xr=E+W_+K
-S2=[('5 Back',E,E,W_,H_),('6 Front board',E,E+H_+K,W_,FB),('6 Front board',E,E+H_+FB+2*K,W_,FB),('7 Base',xr,E,1180,100),('7 Base',xr,E+100+K,1180,100)]+[('8 Base',xr+i*(280+K),E+2*(100+K),280,100) for i in range(3)]+[('9 Glass rest',xr,E+3*(100+K),490,20)]
+def layout(K,E):
+    """both sheets, with K between the parts and E along the edges: 4 and 5 for a saw, 12 and 15 for a CNC cutter"""
+    s1=[('1 Bottom',E,E,2*HL,2*HD),('2 Top',E,E+2*HD+K,2*HL,2*HD),('3 Left side',E+2*HL+K,E,H_,DL),('4 Right side',E+2*HL+K,E+DL+K,H_,DL)]; xr=E+W_+K
+    return s1,[('5 Back',E,E,W_,H_),('6 Front board',E,E+H_+K,W_,FB),('6 Front board',E,E+H_+FB+2*K,W_,FB),('7 Base',xr,E,1180,100),('7 Base',xr,E+100+K,1180,100)]+[('8 Base',xr+i*(280+K),E+2*(100+K),280,100) for i in range(3)]+[('9 Glass rest',xr,E+3*(100+K),490,20)]
+S1,S2=layout(K,E); xr=E+W_+K; k2=K/2
+# saw cuts in order: number, x0, y0, x1, y1 on the sheet
+X1=E+2*HL+k2; X2=X1+k2+H_+k2; Y1=E+2*HD+k2; Y2=Y1+K+2*HD; Y3=E+DL+k2; Y4=Y3+K+DL
+CUT1=[(X1,0,X1,1250),(0,Y1,X1,Y1),(0,Y2,X1,Y2),(X2,0,X2,1250),(X1,Y3,X2,Y3),(X1,Y4,X2,Y4)]
+x1=xr-k2; x2=xr+1180+k2; ya=E+H_+k2; yb=ya+K+FB; yc=yb+K+FB; y1=E+100+k2; y2=y1+K+100; y3=y2+K+100; y4=y3+K+20; q1=xr+280+k2; q2=q1+K+280; q3=q2+K+280
+CUT2=[(x1,0,x1,1250),(0,ya,x1,ya),(0,yb,x1,yb),(0,yc,x1,yc),(x2,0,x2,1250),(x1,y1,x2,y1),(x1,y2,x2,y2),(x1,y3,x2,y3),(x1,y4,x2,y4),(q1,y2,q1,y3),(q2,y2,q2,y3),(q3,y2,q3,y3),(xr+490+k2,y3,xr+490+k2,y4)]
 for rows in(S1,S2):
     for i,p in enumerate(rows):
         assert p[1]+p[3]<=2500-E and p[2]+p[4]<=1250-E,p
@@ -40,7 +47,7 @@ class Sv:
         for y in(y0,y1): s.line(x-q,y,x+q,y,BLUE)
         s.text(x-5/s.k,(y0+y1)/2,t or f0(y1-y0),13,c=BLUE,w=600,rot=-90)
     def out(s,p=6): return f'<svg viewBox="{-p} {-p} {s.w*s.k+2*p:.0f} {s.h*s.k+2*p:.0f}">'+''.join(s.b)+'</svg>'
-def sheet(rows):
+def sheet(rows,cuts=()):
     s=Sv(2500,1300,.40); s.rect(0,0,2500,1250,'#f3eee7',INK,1.5)
     for n,x,y,w,h in rows:
         s.rect(x,y,w,h,BRD,INK,1.2); t=f'{f0(w)} × {f0(h)}'; cx,cy=x+w/2,y+h/2
@@ -50,11 +57,15 @@ def sheet(rows):
             cx+=70
         if 'Back' in n:
             for a,b_,d in BH: s.circ(x+W_-a,y+H_-b_,d/2,'#f3eee7')
-        if h<30: s.text(x+w+15,cy+12,f'{n}  {t}',12,'start',w=600)
-        elif h<=180: s.text(cx,cy+12,f'{n}  {t}',12 if w<400 else 14,w=600)
+        if h<30: s.text(x+w+55,cy+62,f'{n}  {t}',12,'start',w=600)
+        elif h<=180: s.text(cx,cy+12,n.split()[0] if w<400 else f'{n}  {t}',14,w=600)
         else: s.text(cx,cy-5,n,16,w=700); s.text(cx,cy+42,t,14)
+    for i,(a,b_,c,d) in enumerate(cuts,1):
+        s.line(a,b_,c,d,RUST,1.8,'9 5'); v=a==c; m=(a,d-45 if d>=1240 else (b_+d)/2) if v else ((c-45 if a<10 else a+w0(a,c)),b_)
+        s.b.append(f'<circle cx="{m[0]*s.k:.1f}" cy="{m[1]*s.k:.1f}" r="10" fill="{RUST}"/>'); s.text(m[0],m[1]+11,str(i),12,c='#fff',w=700)
     return s
-A=sheet(S1); Bz=sheet(S2)
+w0=lambda a,c:(c-a)*.93
+A=sheet(S1,CUT1); Bz=sheet(S2,CUT2)
 def panel(w,h,k,t): s=Sv(w+230,h+190,k); s.rect(120,60,w,h,BRD,INK,1.5); s.text(120+w/2,30,t,15,w=700); return s
 def lft():
     w,h=DL,H_; s=panel(w,h,.44,'3 Left side, seen from outside'); X=120+w-WIN[0]-WIN[2]; Y=60+h-WIN[1]-WIN[3]; s.rect(X,Y,WIN[2],WIN[3],'#fff',INK,1.4,f'rx="{WR*s.k:.1f}"'); s.text(X+WIN[2]/2,Y+WIN[3]/2,'window' if not WR else f'window, corners R {WR}',14,w=600)
@@ -127,13 +138,13 @@ gls=[('Front, sliding',2,f'{f0(fp[0])} × about 340 to 380','Polished edges. Ove
 hw=[('Sliding track kit with wheels, 6 mm glass',f'rails {f0(W_)} long in one piece, up to 23 deep. See glass-track-spec.md'),('Screws 4 × 40, stainless, countersunk','about 150: strips to panels, and the top'),('Screws 4 × 30','about 20: base to bottom'),('Screws 3.5 × 25','about 100: walnut strips, from behind'),('Wood glue D4, edge sealer, black','all strips, every cut edge and hole'),('Aquarium silicone, black','3 tubes'),('EPDM pond liner','one piece of about 1.7 × 1.0 m'),('Calcium silicate board 6','×'.join(f0(v) for v in dims(next(p for p in P if p[1]=='Heat plate'))[:2]).replace('×',' × ')),('Fan 80 mm, quiet, with 2 grilles','back, high on the left'),('Round grilles for Ø 80 holes','3 outside, and fine steel mesh inside'),('Cable glands M25, long thread','2, in the back. The thread must pass through 18'),('LED strip 24 V, warm white, IP65 or better','about 4.5 m: 2.5 m on the back, 1.7 m on the base'),('Lock for sliding glass','1')]
 IMG=lambda n:f'<img src="pictures/{n}">'
 pages=[f'''<section class="cover"><header><h1>Blue-tongue skink terrarium</h1><p>Build plan 5. Outside 1300 × 600 × 800 mm, base included. All sizes in mm.</p></header><div class="two w64"><figure>{IMG('evening.jpg')}</figure><div>{table(('Material','What you need'),[('Betonplex 18, black','2 sheets of 2500 × 1250'),('Inside strips','Planed pine 27 × 27, '+str(len(bars))+' lengths of 2400'),('Walnut strips, 30 × 10','8 of 1300 for the front<br>16 of 600 for the sides'),('Glass, 6 tempered','3 panes, ordered last'),('Lamps and wiring','see the build guide')])}
-<div class="note"><b>Before you cut</b><ul><li><b>Measure the depth of the cabinet.</b> The width is 2000, but the depth of 500 was only estimated from a photo. With the tank flush at the front, the back of the base ends 540 from the front edge. The whole base must stand on solid wood, so fill the space behind the cabinet top to there. The fan needs 50 free behind the tank.</li><li><b>Measure the board.</b> If it is not 18.0 thick, the back, front boards, sides and strips change. Do this before the CNC shop starts.</li><li>Nothing here has been built yet. Put the box together dry before you glue.</li></ul></div></div></div></section>''',
+<div class="note"><b>Before you cut</b><ul><li><b>Measure the depth of the cabinet.</b> The width is 2000, but the depth of 500 was only estimated from a photo. With the tank flush at the front, the back of the base ends 540 from the front edge. The whole base must stand on solid wood, so fill the space behind the cabinet top to there. The fan needs 50 free behind the tank.</li><li><b>Measure the board.</b> If it is not 18.0 thick, the back, front boards, sides and strips change. Do this before the first cut.</li><li>Nothing here has been built yet. Put the box together dry before you glue.</li></ul></div></div></div></section>''',
 page('The whole box',f'<div class="two w64"><div>{side().out()}</div><div>{frontv().out()}{plan().out()}</div></div>'+cap('Left: cut through the middle, seen from the right end. Right: front view, and a cut from above, 100 over the bottom board.')),
-page('Betonplex, sheet 1 of 2',A.out()+cap('A CNC shop cuts these with the files in the cnc folder. Every panel is drawn with its outside, the smooth face, up. Both sides lie with their lower edge to the left. The front edge of the left side is at the bottom of its panel, that of the right side at the top.'),f'2500 × 1250 × 18. {K} between the parts, for the cutter.'),
-page('Betonplex, sheet 2 of 2',Bz.out()+cap('The panels are drawn with their outside up, so the back is seen from behind. The empty part at the lower right is spare.'),f'2500 × 1250 × 18. {K} between the parts, for the cutter.'),
-page('Openings',f'<div class="open"><div>{lft().out()}</div><div>{rgt().out()}</div><div>{bck().out()}</div></div>'+cap('Distances go to the middle of each hole. The cutter leaves the inside corners of the window slightly round; square them with a sharp chisel or file. The CNC shop also drills all the screw holes; those are in the CNC drawings. Choose the fan, grilles and glands before you order, so they fit these holes.')),
+page('Betonplex, sheet 1 of 2',A.out()+cap('Saw in the order of the red numbers. The saw plan has the settings for each cut. Every panel is drawn with its outside, the smooth face, up. Both sides lie with their lower edge to the left. The front edge of the left side is at the bottom of its panel, that of the right side at the top.'),f'2500 × 1250 × 18. {K} between the parts, for the saw.'),
+page('Betonplex, sheet 2 of 2',Bz.out()+cap('Saw in the order of the red numbers. The panels are drawn with their outside up, so the back is seen from behind. Number 8 is 280 × 100. The empty part at the lower right is spare.'),f'2500 × 1250 × 18. {K} between the parts, for the saw.'),
+page('Openings',f'<div class="open"><div>{lft().out()}</div><div>{rgt().out()}</div><div>{bck().out()}</div></div>'+cap('Distances go to the middle of each hole. The screw holes are in the saw plan. Have the fan, grilles and glands in your hands before you drill, so they fit.')),
 page('Parts and inside strips',f'<div class="two"><div><h2>Betonplex 18</h2>{table(("No.","Part","Qty","Size"),bp)}</div><div><h2>Pine 27 × 27, inside the corners</h2>{table(("Where","Qty","Length"),srow)}<div style="margin-top:10px">{nest().out()}</div></div></div>'+cap('Seal the strips on all sides and paint them black before you mount them. The strips along the bottom end up behind the pond liner.')),
-page('The front in detail',f'<div class="two w64"><div>{front().out()}</div><div><h2>Walnut strips</h2><p>Four strips on each front board, and the same four low and four high on both sides, at the same heights. So the lines run round the corners.</p><p>Cut both ends of the front strips at 45°, and the front end of every side strip. Lengths are measured over the long, outer face: 1300 and 600.</p><p> Leave 10 free below the first strip, 10 between the strips and 10 above the last: 4 × 30 + 5 × 10 = 170.</p><p>Screw them on from behind through the board with 3.5 × 25 screws, six per long strip and three per short one. Glue holds badly on the smooth film. The CNC shop drills these holes in the boards. Countersink them on the inside. Drill the walnut too: the screw goes only 7 into it.</p><h2>Height of the lip</h2><p>The glass starts {f0(ZD-CAB)} above the cabinet. Inside, the front board stands {FB} above the bottom, so about 30 stays free above the soil.</p>{corner().out()}</div></div>'),
+page('The front in detail',f'<div class="two w64"><div>{front().out()}</div><div><h2>Walnut strips</h2><p>Four strips on each front board, and the same four low and four high on both sides, at the same heights. So the lines run round the corners.</p><p>Cut both ends of the front strips at 45°, and the front end of every side strip. Lengths are measured over the long, outer face: 1300 and 600.</p><p> Leave 10 free below the first strip, 10 between the strips and 10 above the last: 4 × 30 + 5 × 10 = 170.</p><p>Screw them on from behind through the board with 3.5 × 25 screws, six per long strip and three per short one. Glue holds badly on the smooth film. Drill the holes in the boards 4.5 and countersink them on the inside. The saw plan has the places. Drill the walnut too: the screw goes only 7 into it.</p><h2>Height of the lip</h2><p>The glass starts {f0(ZD-CAB)} above the cabinet. Inside, the front board stands {FB} above the bottom, so about 30 stays free above the soil.</p>{corner().out()}</div></div>'),
 page('Glass and hardware',f'<h2>Glass, 6 mm tempered</h2>{table(("Pane","Qty","Size","Note"),gls)}{cap("The drawings show a plain track; a kit with wheels takes more height. Order the front panes after the track is in, from sizes you measure yourself. Tempered glass cannot be trimmed. A front pane is lifted into the top track and lowered into the bottom one. Test that with a strip of board first.")}<h2>Hardware</h2><div class="sm">{table(("Item","How many, where"),hw)}</div>')]
 CSS='''@page{size:A4 landscape;margin:0}*{box-sizing:border-box}body{margin:0;font:13.5px/1.45 "Segoe UI",Arial,sans-serif;color:#1d1a17}section{width:297mm;height:209.5mm;padding:12mm 14mm 10mm;page-break-after:always;overflow:hidden}section:last-child{page-break-after:auto}
 header{display:flex;align-items:baseline;gap:18px;margin-bottom:12px}h1{font-size:25px;font-weight:600;margin:0;white-space:nowrap}header p{margin:0;font-size:14px}h2{font-size:15px;margin:8px 0 5px}svg{display:block;width:100%;height:auto;max-height:152mm}svg text{font-family:"Segoe UI",Arial,sans-serif}

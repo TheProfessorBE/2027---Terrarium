@@ -1,12 +1,12 @@
 # Blue-tongue skink terrarium
 
-A planted, naturalistic home for a blue-tongue skink: **130 × 60 × 80 cm**, black betonplex dressed with walnut, sliding glass in front and a fixed window on the side. The box is drawn so a CNC shop can cut every panel from two sheets, and you can put it together with screws, glue and simple tools.
+A planted, naturalistic home for a blue-tongue skink: **130 × 60 × 80 cm**, black betonplex dressed with walnut, sliding glass in front and a fixed window on the side. Every panel comes from two sheets, sawn with a track saw and two hole saws, and goes together with screws, glue and simple tools.
 
 ![The terrarium in the evening](docs/images/evening.jpg)
 
 > **Status: designed, not built yet.** Sizes, strength and heat are calculated, not tested. All pictures are renders. Read [before you order](#before-you-order) first.
 
-**Go straight to:** [CNC package (zip)](build-plan/terrarium-cnc.zip) · [CNC drawings](build-plan/cnc/cnc-drawings.pdf) · [Build plan](build-plan/build-plan-v5.pdf) · [Build guide](build-plan/build-guide.pdf)
+**Go straight to:** [Saw plan](build-plan/saw-plan.pdf) · [Build plan](build-plan/build-plan-v5.pdf) · [Build guide](build-plan/build-guide.pdf)
 
 ## At a glance
 
@@ -32,17 +32,17 @@ Pine strips in the inside corners hold the panels together. Almost every screw g
 
 ![The side window](docs/images/side-window.jpg)
 
-The opening has square corners, in line with the walnut strips. The pane sits behind it and overlaps the opening by 15 mm all round: 490 × 436 mm. A CNC cutter leaves inside corners slightly round, so finish those four with a sharp chisel or file.
+The opening has square corners, in line with the walnut strips. The pane sits behind it and overlaps the opening by 15 mm all round: 490 × 436 mm. Drill the four corners, saw between them, then square them with a sharp chisel.
 
 ## Cutting
 
 | Sheet 1 | Sheet 2 |
 |---|---|
-| ![Sheet 1](docs/images/cnc-sheet-1.png) | ![Sheet 2](docs/images/cnc-sheet-2.png) |
+| ![Sheet 1](docs/images/saw-sheet-1.png) | ![Sheet 2](docs/images/saw-sheet-2.png) |
 
-- [`build-plan/cnc/`](build-plan/cnc) holds two nested sheets and one DXF for each part, all 1:1 in mm.
-- Everything is cut right through from one side. The screw holes are included, and get countersunk by hand.
-- The shop's instructions are in English and Dutch, on page 1 of the [drawings](build-plan/cnc/cnc-drawings.pdf).
+- The [saw plan](build-plan/saw-plan.pdf) has every cut in order, a drilling page for each panel, and the pine and walnut strips.
+- Hole saws: 80 mm for the air holes and the fan, 25 or 26 mm for the cable glands.
+- Prefer a CNC shop? The [CNC package](build-plan/terrarium-cnc.zip) has the same parts as DXF files, with [drawings](build-plan/cnc/cnc-drawings.pdf) in English and Dutch.
 - **The cut edges come out as bare brown plywood.** Sand them and seal them all, the holes too: primer and two or three thin coats of black paint, or edge sealer.
 
 ## Building it
@@ -71,18 +71,19 @@ Mains wiring is work for an electrician.
 ## Before you order
 
 1. **Measure the cabinet.** The base needs solid support up to 540 mm from the front edge, and the cabinet must carry about 220 kg.
-2. **Have the shop measure the board.** The parts assume exactly 18.0 mm. If it is more than 0.3 mm off, the files must change first.
+2. **Measure the board before the first cut.** The parts assume exactly 18.0 mm. If it is more than 0.3 mm off, some sizes must change first.
 3. **Order the front glass last.** The sliding track sets its height, and tempered glass cannot be cut afterwards.
 
 ## Still open
 
 - **Sliding track for the front glass.** The search brief is in [`glass-track-spec.md`](build-plan/glass-track-spec.md).
+- **Lamps, heating, fan and control.** First choices are in the build guide. The search brief is in [`equipment-spec.md`](build-plan/equipment-spec.md).
 
 ## What is in this repository
 
 | Path | What it is |
 |---|---|
-| [`build-plan/`](build-plan) | Plan, guide, CNC files and the scripts that make them |
+| [`build-plan/`](build-plan) | Plan, guide, saw plan, CNC files and the scripts that make them |
 | [`model/box5.py`](model/box5.py) | Every size of the current version, with checks for overlaps and screw positions |
 | [`model/`](model) | Blender scene: `shell5.py`, `stills5.py` and `film5.py` belong to the current version |
 | [`film/`](film) | Scripts that cut the film and make its sound |
@@ -90,4 +91,4 @@ Mains wiring is work for an electrician.
 
 The current version has a **5** in its file names. Files without it, such as `build-plan/betonplex-sheet-1.dxf`, `drawings/` and `page/`, belong to older versions: **do not cut from those**. Films and large renders are not included.
 
-To change a size, edit `model/box5.py` and run it to check. Then run `plan5.py`, `guide5.py` and `cnc5.py` in `build-plan/`.
+To change a size, edit `model/box5.py` and run it to check. Then run `plan5.py`, `guide5.py`, `saw5.py` and `cnc5.py` in `build-plan/`.
