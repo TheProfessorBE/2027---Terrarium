@@ -51,7 +51,7 @@ The control is designed: see [control-plan.md](control-plan.md). A KinCony B4 co
 | # | Item | Qty | Must have | Starting point |
 |---|---|---|---|---|
 | 14 | Fan | 1 | 80 × 80 × 25 mm, 12 V, screw holes 71.5 mm apart, quiet (under 20 dB(A)), made for running non-stop | Noctua NF-A8 PWM |
-| 15 | 12 V supply, Snappy 20 W from LEDmegastore | 1 | **Chosen**, see [shopping-list-control.md](shopping-list-control.md). Do not search. Item 14 needs a 4-pin plug and must run at full speed without a signal | |
+| 15 | 12 V supply, Mean Well HDR-30-12 | 1 | **Chosen**, see [shopping-list-control.md](shopping-list-control.md). Do not search. Item 14 needs a 4-pin plug and must run at full speed without a signal | |
 | 16 | Fan grille | 2 | For an 80 mm fan, black, metal | |
 | 17 | Round vent grille | 3 | For a hole of 80 mm, black, at most 105 mm outside | |
 | 18 | Fine stainless mesh | 1 | About 1 mm openings, enough for four pieces of 120 × 120 mm | |

@@ -14,15 +14,15 @@ Prices checked on 1 January 2027, before shipping. Nothing has been ordered.
 | 8 | LED strip for the glow: COB, 24 V, 2900 K, IP68, 5 m | 1 roll | € 21.01 | [LEDmegastore](https://ledmegastore.nl/waterdichte-enkelkleurige-led-strips-12v-24v/12290-5m-15w-m-cob-led-strip-24v-dc-ip68-240-led-s-per-meter-cob-led-3-jaar-garantie.html) |
 | 9 | LED bars for daylight: LEDmegastore 3086, 1 m, 15 W, 24 V. **2 × cold (Koud), 1 × warm (Warm)** | 3 | € 19.17 each, € 57.51 | [LEDmegastore](https://ledmegastore.nl/overige/3086-1m-15w-alu-profiel-24v-dc-ip65-waterdicht-met-stekker.html) |
 | 10 | UVB kit: Arcadia ProT5, **12 %**, 24 W, with tube, reflector and ballast | 1 | € 89.98 * | [De Kammieshop](https://www.dekammieshop.nl/arcadia-24w-pro-t5-uvb-kit-12percent-uv-lamp) |
-| 11 | 12 V supply: Snappy 20 W, 1.67 A, ref. 12360 | 1 | € 10.65 | [LEDmegastore](https://ledmegastore.nl/12v-voedingen/12360-snappy-20w-12v-dc-voeding-167a-ip20-binnenshuis-4251125203364.html) |
+| 11 | 12 V supply: Mean Well **HDR-30-12**, 2 A, DIN rail | 1 | € 17.36 | [Amazon](https://www.amazon.com.be/dp/B071KXJPYB) |
 | 12 | MOSFET board for dimming the LEDs: 4 channels, 3 to 20 V in, 3.7 to 27 V out, brand JXRSKJ, pack of 2 | 1 pack | € 16.99 | Amazon, Prime. Search "PWM MOSFET Board 4 Channel JXRSKJ" |
 | 13 | Lamp fittings: Arcadia ceramic lamp holder **Pro** with bracket, E27, for items 1 and 2 | 2 | € 24.99 each, € 49.98 * | [De Kammieshop](https://www.dekammieshop.nl/en/arcadia-ceramic-lamp-holder-plus-bracket-pro) |
 | 14 | Lamp cages: Arcadia heat lamp cage, 120 × 220 mm, for items 1 and 2 | 2 | € 21.69 each, € 43.38 * | [De Kammieshop](https://www.dekammieshop.nl/arcadia-heat-lamp-cage) |
 
-**Total: € 404.15 plus $ 90.00**, without the 24 V supply, before shipping and import costs.
+**Total: € 410.86 plus $ 90.00**, without the 24 V supply, before shipping and import costs.
 
 ## Notes
-- **Supplies:** the 24 V one feeds only the bars and the strip, 120 W at most. The 12 V one feeds the KinCony and the fan. The shop sells the 12 V one for LEDs and does not guarantee other use: test it with the KinCony and the fan for a day, and check that it stays at 12 V. Mean Well HDR-30-12 is the fallback. No DIN rail clip.
+- **Supplies:** the 24 V one feeds only the bars and the strip, 120 W at most. The 12 V one feeds the KinCony and the fan. The 12 V one can be turned from 10.8 to 13.8 V: set it to 12 V before connecting the KinCony.
 - **24 V supply:** set the 115/230 V switch to **230 V** before the first power-up. It goes on a home-made DIN rail adapter: keep the ventilation holes free, earth the metal case, and cover the 230 V terminals.
 - **MOSFET board:** two boards in the pack, one is spare. It takes at most 27 V, so measure the 24 V supply before connecting: it can be turned up to 29 V.
 - **LED strip:** the roll covers the back (about 2.5 m) and the base (about 2 m). It can be cut every 5 cm. Seal the cut ends again. The page gives both 12 and 15 W per metre.
