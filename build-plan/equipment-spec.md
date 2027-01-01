@@ -29,7 +29,7 @@ The products named here come from an earlier search on dekammieshop.nl on 30 Dec
 | 2 | Night heater | 1 | Ceramic, no light, 100 W, E27, may be pulsed or dimmed. Also list a 150 W version | Arcadia ceramic heater 100 W, € 18.99 |
 | 3 | Lamp fitting with bracket | 2 | **Ceramic** E27, rated for at least 150 W and for ceramic heaters, metal parts can be earthed | Arcadia ceramic lamp holder with bracket, € 24.99 |
 | 4 | Lamp cage | 2 | Metal, closed on all sides, about 120 mm wide and 220 mm high or smaller, screws to a flat surface | Arcadia heat lamp cage 120 × 220, € 21.69 |
-| 5 | UVB kit | 1 | T5 HO, 10 to 14 % UVB, with reflector and ballast. 24 W of about 55 cm, and also list 39 W of about 85 cm. On/off only, no dimming needed | Arcadia ProT5 kit 24 W 12 %, € 89.98 |
+| 5 | UVB kit, Arcadia ProT5 12 %, 24 W | 1 | **Chosen**, see [shopping-list-control.md](shopping-list-control.md). Do not search | |
 | 6 | Daylight bars | 3 | **Chosen, do not search:** LEDmegastore 3086, 1 m, 15 W, 24 V, IP65, 2 × 6000 K and 1 × 3000 K | [€ 19.17 each](https://ledmegastore.nl/overige/3086-1m-15w-alu-profiel-24v-dc-ip65-waterdicht-met-stekker.html) |
 
 ### Control
@@ -59,9 +59,9 @@ The control is designed: see [control-plan.md](control-plan.md). A KinCony B4 co
 ### Glow behind and below the tank
 | # | Item | Qty | Must have |
 |---|---|---|---|
-| 19 | LED strip | 4.5 m | 24 V, warm white 2700 to 3000 K, about 10 W/m, IP65 or better, high colour rendering, no visible dots |
+| 19 | LED strip, COB, 24 V, 3000 K, 10 W/m, IP65 | 5 m | **Chosen**, see [shopping-list-control.md](shopping-list-control.md). Do not search |
 | 20 | Aluminium profile with milky cover | 4.5 m | Fits item 19, low and narrow |
-| 21 | 24 V supply | 1 | DIN rail, 150 W, for 90 W of LEDs |
+| 21 | 24 V supply, Mean Well HDR-150-24 | 1 | **Chosen**, see [shopping-list-control.md](shopping-list-control.md). Do not search |
 | 22 | (included in item 11) | | |
 
 ### Small parts

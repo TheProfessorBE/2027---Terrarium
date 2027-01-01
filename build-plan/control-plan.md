@@ -19,7 +19,7 @@ Simplified on 1 January 2027, for a bearded dragon. Nothing has been bought or t
 | 3 × TinyTronics 001958 MOSFET module, 5 to 36 V, 15 A | Dimming the LEDs | In stock at home |
 | [LEDmegastore 3086](https://ledmegastore.nl/overige/3086-1m-15w-alu-profiel-24v-dc-ip65-waterdicht-met-stekker.html) LED bar, 1 m, 15 W, 24 V: **2 × cold 6000 K and 1 × warm 3000 K**, € 19.17 each | Daylight, 3000 lumens together | Chosen |
 | Over-temperature cut-out with manual reset | Safety | To find |
-| 24 V supply, 150 W | LEDs, 90 W | To find. Mean Well HDR-150-24 is a candidate |
+| 24 V supply, Mean Well HDR-150-24, 150 W | LEDs, 90 W | Chosen, see the [shopping list](shopping-list-control.md) |
 | 12 V supply, about 25 W | KinCony and fan | To find |
 | RCBO 30 mA, lockable main switch | Safety | To find |
 | Battery for the clock of the KinCony | Right time after a power cut | Check the type on the board |
