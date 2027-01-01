@@ -16,8 +16,10 @@ Prices checked on 1 January 2027, before shipping. Nothing has been ordered.
 | 10 | UVB kit: Arcadia ProT5, **12 %**, 24 W, with tube, reflector and ballast | 1 | € 89.98 * | [De Kammieshop](https://www.dekammieshop.nl/arcadia-24w-pro-t5-uvb-kit-12percent-uv-lamp) |
 | 11 | 12 V supply: Mean Well **HDR-30-12**, DIN rail | 1 | € 16.94 | [Sander Vunderink](https://www.sandervunderink.nl/mean-well-voeding-150w-24v-dc.html) |
 | 12 | MOSFET board for dimming the LEDs: 4 channels, 3 to 20 V in, 3.7 to 27 V out, brand JXRSKJ, pack of 2 | 1 pack | € 16.99 | Amazon, Prime. Search "PWM MOSFET Board 4 Channel JXRSKJ" |
+| 13 | Lamp fittings: Arcadia ceramic lamp holder **Pro** with bracket, E27, for items 1 and 2 | 2 | € 24.99 each, € 49.98 * | [De Kammieshop](https://www.dekammieshop.nl/en/arcadia-ceramic-lamp-holder-plus-bracket-pro) |
+| 14 | Lamp cages: Arcadia heat lamp cage, 120 × 220 mm, for items 1 and 2 | 2 | € 21.69 each, € 43.38 * | [De Kammieshop](https://www.dekammieshop.nl/arcadia-heat-lamp-cage) |
 
-**Total: € 317.65 plus $ 90.00**, without the 24 V supply, before shipping and import costs.
+**Total: € 411.01 plus $ 90.00**, without the 24 V supply, before shipping and import costs.
 
 ## Notes
 - **Supplies:** the 24 V one feeds only the bars and the strip, 120 W at most. The 12 V one feeds the KinCony and the fan. Delivery of the 12 V one to Belgium is not checked.
