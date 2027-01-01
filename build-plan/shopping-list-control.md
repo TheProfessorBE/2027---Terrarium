@@ -6,7 +6,7 @@ Prices checked on 1 January 2027, before shipping. Nothing has been ordered.
 |---|---|---|---|---|
 | 1 | Basking light: Arcadia Halogen Basking Spot **75 W** | 1 | € 18.99 * | [De Kammieshop](https://www.dekammieshop.nl/en/arcadia-halogen-basing-spot-75w) |
 | 2 | Ceramic heater: Arcadia **100 W**, E27 | 1 | € 18.99 * | [De Kammieshop](https://www.dekammieshop.nl/en/arcadia-ceramic-heater-100w) |
-| 3 | Controller: **Waveshare ESP32-S3-ETH-8DI-8RO**, SKU 31130. Not "POE", not "-C" | 1 | Price to fill in ($ 45 to 50 at Waveshare) | [Amazon.de](https://www.amazon.de/dp/B0F93T93BL) |
+| 3 | Controller: **Waveshare ESP32-S3-ETH-8DI-8RO**, SKU 31130. Not "POE", not "-C" | 1 | € 60 to 70 | [Amazon.de](https://www.amazon.de/dp/B0F93T93BL) |
 | 4 | Dimmer: Shelly Pro Dimmer 2PM, Wi-Fi and LAN. Choose style **2PM** | 1 | € 55.99 | [Amazon](https://www.amazon.com.be/dp/B0CV843RRW) |
 | 5 | Temperature sensors: DS18B20, waterproof, 2 m, brand JOYXYTOP, pack of 5 | 1 pack (2 spare) | € 11.30 | [Amazon](https://www.amazon.com.be/dp/B0HG8Y9X45) |
 | 6 | Humidity sensor: DHT22 / AM2302 with cable, brand Andymoro, pack of 3 | 1 pack (2 spare) | € 9.38 | [Amazon](https://www.amazon.com.be/dp/B0HJHDHS2K) |
@@ -19,7 +19,7 @@ Prices checked on 1 January 2027, before shipping. Nothing has been ordered.
 | 13 | Lamp fittings: Arcadia ceramic lamp holder **Pro** with bracket, E27, for items 1 and 2 | 2 | € 24.99 each, € 49.98 * | [De Kammieshop](https://www.dekammieshop.nl/en/arcadia-ceramic-lamp-holder-plus-bracket-pro) |
 | 14 | Lamp cages: Arcadia heat lamp cage, 120 × 220 mm, for items 1 and 2 | 2 | € 21.69 each, € 43.38 * | [De Kammieshop](https://www.dekammieshop.nl/arcadia-heat-lamp-cage) |
 
-**Total: € 410.86**, without the controller and the 24 V supply, before shipping and import costs.
+**Total: about € 471 to 481**, without the 24 V supply, before shipping and import costs.
 
 ## Notes
 - **Supplies:** the 24 V one feeds only the bars and the strip, 120 W at most. The 12 V one feeds the controller and the fan. The 12 V one can be turned from 10.8 to 13.8 V: set it to 12 V before connecting the controller.
