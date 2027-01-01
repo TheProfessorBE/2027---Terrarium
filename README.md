@@ -1,10 +1,10 @@
-# Blue-tongue skink terrarium
+# Bearded dragon terrarium
 
-A planted, naturalistic home for a blue-tongue skink: **130 × 60 × 80 cm**, black betonplex dressed with walnut, sliding glass in front and a fixed window on the side. Every panel comes from two sheets, sawn with a track saw and two hole saws, and goes together with screws, glue and simple tools.
+A planted, naturalistic home for a bearded dragon: **130 × 60 × 80 cm**, black betonplex dressed with walnut, sliding glass in front and a fixed window on the side. Every panel comes from two sheets, sawn with a track saw and two hole saws, and goes together with screws, glue and simple tools.
 
 ![The terrarium in the evening](docs/images/evening.jpg)
 
-> **Status: designed, not built yet.** Sizes, strength and heat are calculated, not tested. All pictures are renders. Read [before you order](#before-you-order) first.
+> **Status: designed, not built yet.** Sizes, strength and heat are calculated, not tested. All pictures are renders. They still show a blue-tongue skink, the animal of the first plan. Read [before you order](#before-you-order) first.
 
 **Go straight to:** [Saw plan](build-plan/saw-plan.pdf) · [Build plan](build-plan/build-plan-v5.pdf) · [Build guide](build-plan/build-guide.pdf)
 
@@ -54,15 +54,17 @@ The [build guide](build-plan/build-guide.pdf) has the full text, the shopping li
 | ![Step 1](docs/images/step1.jpg)<br>**1. Bottom and base.** Fix the base pieces and the first strips. | ![Step 2](docs/images/step2.jpg)<br>**2. Back.** Add the upright strips and stand it on the bottom. |
 | ![Step 3](docs/images/step3.jpg)<br>**3. Sides.** Walnut first, then the inside strips, then fix both sides. | ![Step 4](docs/images/step4.jpg)<br>**4. Front boards.** The walnut meets at 45° at both corners. |
 | ![Step 5](docs/images/step5.jpg)<br>**5. Top frame.** The last strips, flush with the upper edge. | ![Step 6](docs/images/step6.jpg)<br>**6. Glass.** Pond liner, side pane and track. Then measure for the front panes. |
-| ![Step 7](docs/images/step7.jpg)<br>**7. Lid and lamps.** Heat plate, lamps and fan. The lid screws on from above. | ![Finished](docs/images/day.jpg)<br>**Done.** Test it empty for a week before the skink moves in. |
+| ![Step 7](docs/images/step7.jpg)<br>**7. Lid and lamps.** Heat plate, lamps and fan. The lid screws on from above. | ![Finished](docs/images/day.jpg)<br>**Done.** Test it empty for a week before the dragon moves in. |
 
 ## Light, heat and air
 
 | | |
 |---|---|
-| Basking | One 75 W halogen spot at the left end, dimmed by an ESP32. Target 40 to 46 °C on the stone |
+| Basking | One 75 W halogen spot at the left end, dimmed by an ESP32. Target 42 to 45 °C on the stone |
 | Night | One 100 W ceramic heater. By estimate it holds 21 °C in a 15 °C room with the fan slow, but not 24 °C |
 | UVB and daylight | 24 W T5 UVB kit and three 15 W LED bars (2 cold, 1 warm), on a day rhythm from the ESP32 |
+| Targets | Cool end 25 to 29 °C by day, 17 to 24 °C at night, humidity 30 to 60 %. Based on [ReptiFiles](https://reptifiles.com/bearded-dragon-care/) |
+| Floor space | ReptiFiles advises 180 × 60 cm for an adult, and 120 × 60 cm only for a small adult of about 45 cm. This tank has 124 × 55 cm inside |
 | Air | In low on the right through three 80 mm holes, out high at the back through an 80 mm fan |
 | Safety | A separate over-temperature cut-out switches off both heat lamps, without help from the ESP32 |
 

@@ -1,4 +1,4 @@
-# Find: lamps, heating, air and control for a blue-tongue skink terrarium
+# Find: lamps, heating, air and control for a bearded dragon terrarium
 
 ## Task
 Find a buyable product for every item below, with delivery to Belgium. Give 2 options per item where you can: the best fit and a cheaper one. Research only: do not order anything, create accounts or contact sellers.
@@ -8,16 +8,17 @@ Find a buyable product for every item below, with delivery to Belgium. Give 2 op
 - Wooden box (18 mm betonplex) with glass in front and on the left. A 6 mm calcium silicate heat plate sits under the lid, above the heat lamps.
 - All lamps hang inside, under the lid. The lid lifts off, so cables need plugs or about 60 cm of slack.
 - Room: as cold as 15 °C at night. The tank is sandy, with some humidity.
-- Animal: blue-tongue skink, a strong ground lizard. It cannot be allowed to touch a hot lamp.
+- Animal: bearded dragon. It climbs and likes to bask high up. It cannot be allowed to touch a hot lamp.
 - Mains is 230 V, 50 Hz. An electrician builds the control box: a separate cabinet with DIN rail, next to the tank.
 
 ## Targets
 | | |
 |---|---|
-| Basking stone surface | 40 to 46 °C |
-| Cool end by day | 21 to 29 °C |
-| Night | 18 to 24 °C |
-| UV index at the skink's back | 3 to 4, about 47 cm below the tube |
+| Basking stone surface | 42 to 45 °C |
+| Cool end by day | 25 to 29 °C |
+| Night | 17 to 24 °C, a young or sick animal 20 to 22 °C |
+| Humidity, cool end | 30 to 60 % |
+| UV index at the dragon's back | 4 to 4.5, about 41 cm below the tube, no mesh |
 
 ## Shopping list
 Items 1 to 4 are **chosen** as well, from De Kammieshop: see [shopping-list-control.md](shopping-list-control.md). Do not search for them.

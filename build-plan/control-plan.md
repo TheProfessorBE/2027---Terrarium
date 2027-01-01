@@ -26,7 +26,7 @@ Simplified on 1 January 2027, for a bearded dragon. Nothing has been bought or t
 | RCBO 30 mA, lockable main switch | Safety | To find |
 | Battery for the clock of the controller | Right time after a power cut | Check the type on the board |
 | Thermometer with its own alarm | Warns when everything else is down | To find |
-| AM2302 humidity sensor (wired DHT22) | Humidity, 30 to 40 % | Chosen, see the [shopping list](shopping-list-control.md) |
+| AM2302 humidity sensor (wired DHT22) | Humidity, 30 to 60 % | Chosen, see the [shopping list](shopping-list-control.md) |
 
 ## What controls what
 | Load | Power | Path |
@@ -93,7 +93,7 @@ The ESP only accepts values inside the limits.
 | Setpoint | Start | Limits |
 |---|---|---|
 | Basking stone | 42 °C, held by dimming the lamp | 30 to 45 °C |
-| Heater by day, cool end | 22 °C | 15 to 26 °C |
+| Heater by day, cool end | 25 °C | 15 to 26 °C |
 | Heater at night, cool end | 17 °C for a healthy adult, 20 to 22 °C for a young or sick animal | 15 to 24 °C |
 | Fan speeds up, cool end | 27 °C | 24 to 30 °C |
 

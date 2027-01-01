@@ -1,7 +1,8 @@
-# Blue-tongue skink terrarium, 1300 x 600 x 800 mm (current version)
+# Bearded dragon terrarium, 1300 x 600 x 800 mm (current version)
 
 This is the version to build. Everything below the line "Older versions" is kept for reference only. Sizes live in `model/box5.py`, which also checks that no parts overlap. `build-plan/plan5.py` and `guide5.py` make the documents, `model/stills5.py` and `film5.py` the pictures and film.
 
+- Animal: bearded dragon since January 2027. The older versions, pictures, film and 3D model were made for a blue-tongue skink. Targets, from ReptiFiles: basking stone 42-45 C, cool end 25-29 C by day, night 17-24 C, humidity 30-60 %, UV index 4-4.5 at about 41 cm from the tube.
 - Side window: opening 460 x 406 with square corners, pane 490 x 436 behind it. Corners with a 60 radius were tried and rejected (`WR` in `box5.py`).
 - Cutting: by hand, with `build-plan/saw-plan.pdf` (made by `saw5.py`). The CNC files are an alternative.
 - CNC files: `build-plan/cnc5.py` writes `build-plan/cnc/` (two nested sheets, one DXF per part, drawings). Zip that folder as `terrarium-cnc.zip` after each change.
@@ -16,7 +17,7 @@ This is the version to build. Everything below the line "Older versions" is kept
 
 ---
 
-# Older versions (superseded)
+# Older versions (superseded, for a blue-tongue skink)
 
 ## Blue-tongue skink terrarium, 1240 x 650 x 800 mm
 
