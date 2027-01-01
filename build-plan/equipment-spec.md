@@ -61,7 +61,7 @@ The control is designed: see [control-plan.md](control-plan.md). A KinCony B4 co
 |---|---|---|---|
 | 19 | LED strip, COB, 24 V, 2900 K, IP68, 10 mm wide | 5 m | **Chosen**, see [shopping-list-control.md](shopping-list-control.md). Do not search |
 | 20 | Aluminium profile with milky cover | 4.5 m | Fits item 19, low and narrow |
-| 21 | 24 V supply, Mean Well HDR-150-24 | 1 | **Chosen**, see [shopping-list-control.md](shopping-list-control.md). Do not search |
+| 21 | 24 V supply, Mean Well LRS-150-24 | 1 | **Chosen**, see [shopping-list-control.md](shopping-list-control.md). Do not search |
 | 22 | (included in item 11) | | |
 
 ### Small parts
