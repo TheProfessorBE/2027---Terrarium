@@ -9,7 +9,7 @@ Prices checked on 1 January 2027, before shipping. Nothing has been ordered.
 | 3 | Controller: KinCony B4 | 1 | $ 90.00 | [KinCony](https://shop.kincony.com/products/esp32-smart-controller-b4-4ch-relay) |
 | 4 | Dimmer: Shelly Pro Dimmer 2PM, Wi-Fi and LAN. Choose style **2PM** | 1 | € 55.99 | [Amazon](https://www.amazon.com.be/dp/B0CV843RRW) |
 | 5 | Temperature sensors: DS18B20, waterproof, 2 m, brand JOYXYTOP, pack of 5 | 1 pack (2 spare) | € 11.30 | [Amazon](https://www.amazon.com.be/dp/B0HG8Y9X45) |
-| 6 | Humidity sensor: AM2302 (DHT22 in a housing, with wires) | 1 | € 9.95 | [Elektronica voor jou](https://elektronicavoorjou.nl/product/am2302-temperatuur-vochtigheid/) |
+| 6 | Humidity sensor: DHT22 / AM2302 with cable, brand Andymoro, pack of 3 | 1 pack (2 spare) | € 9.38 | [Amazon](https://www.amazon.com.be/dp/B0HJHDHS2K) |
 | 7 | 24 V supply: Mean Well **LRS-150-24**, 156 W. Sold as "KingLed - MeanWell Power Supply LRS-150-24", code 1987 | 1 | Price to fill in | Amazon. Search "KingLed MeanWell LRS-150-24" |
 | 8 | LED strip for the glow: COB, 24 V, 2900 K, IP68, 5 m | 1 roll | € 21.01 | [LEDmegastore](https://ledmegastore.nl/waterdichte-enkelkleurige-led-strips-12v-24v/12290-5m-15w-m-cob-led-strip-24v-dc-ip68-240-led-s-per-meter-cob-led-3-jaar-garantie.html) |
 | 9 | LED bars for daylight: LEDmegastore 3086, 1 m, 15 W, 24 V. **2 × cold (Koud), 1 × warm (Warm)** | 3 | € 19.17 each, € 57.51 | [LEDmegastore](https://ledmegastore.nl/overige/3086-1m-15w-alu-profiel-24v-dc-ip65-waterdicht-met-stekker.html) |
@@ -19,7 +19,7 @@ Prices checked on 1 January 2027, before shipping. Nothing has been ordered.
 | 13 | Lamp fittings: Arcadia ceramic lamp holder **Pro** with bracket, E27, for items 1 and 2 | 2 | € 24.99 each, € 49.98 * | [De Kammieshop](https://www.dekammieshop.nl/en/arcadia-ceramic-lamp-holder-plus-bracket-pro) |
 | 14 | Lamp cages: Arcadia heat lamp cage, 120 × 220 mm, for items 1 and 2 | 2 | € 21.69 each, € 43.38 * | [De Kammieshop](https://www.dekammieshop.nl/arcadia-heat-lamp-cage) |
 
-**Total: € 411.01 plus $ 90.00**, without the 24 V supply, before shipping and import costs.
+**Total: € 410.44 plus $ 90.00**, without the 24 V supply, before shipping and import costs.
 
 ## Notes
 - **Supplies:** the 24 V one feeds only the bars and the strip, 120 W at most. The 12 V one feeds the KinCony and the fan. Delivery of the 12 V one to Belgium is not checked.
@@ -30,5 +30,5 @@ Prices checked on 1 January 2027, before shipping. Nothing has been ordered.
 - **UVB kit:** on/off only, never dim it. Replace the tube every 12 months.
 - **Shelly:** ask Shelly about the 100 W ceramic heater before ordering. Do not buy the "Wave" version, that one is Z-Wave.
 - **Humidity sensor:** it uses one data wire, but not the same language as the DS18B20. It goes on its own terminal, **IO17**. The DS18B20 sensors stay together on IO48.
-- **Humidity sensor, place:** cool end, in the shade, away from water and sand. Use 3V3, not 5 V. The cable it comes with is probably short. Test it with the full cable length first.
+- **Humidity sensor, place:** cool end, in the shade, away from water and sand. Use 3V3, not 5 V. The cable length is not stated, so it is probably short. Test it with the full cable length first.
 - **Temperature sensors:** the chip maker is not stated, so compare all five before building them in: together in ice water (0 °C) and in warm water of about 42 °C. Use the three that agree best. The cable is 2 m: lengthen it outside the tank if needed. Keep the cable away from the lamp and the heater.
