@@ -20,7 +20,7 @@ Find a buyable product for every item below, with delivery to Belgium. Give 2 op
 | UV index at the skink's back | 3 to 4, about 47 cm below the tube |
 
 ## Shopping list
-The products named here come from an earlier search on dekammieshop.nl on 30 December 2026. Check that they still exist and compare them with others.
+Items 1 to 4 are **chosen** as well, from De Kammieshop: see [shopping-list-control.md](shopping-list-control.md). Do not search for them.
 
 ### Light and heat
 | # | Item | Qty | Must have | Starting point |

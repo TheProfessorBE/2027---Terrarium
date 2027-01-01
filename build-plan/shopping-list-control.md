@@ -21,6 +21,18 @@ Prices checked on 1 January 2027, before shipping. Nothing has been ordered.
 
 **Total: about € 496 to 506**, before shipping and import costs.
 
+## Order overview
+| Shop | Items | Total |
+|---|---|---|
+| De Kammieshop | 1, 2, 10, 13, 14 | € 221.32 * |
+| Amazon | 3, 4, 5, 6, 7, 11, 12 | about € 196 to 206 |
+| LEDmegastore | 8, 9 | € 78.52 |
+
+- **Wait with the Shelly (item 4)** until Shelly confirms that it may run the 100 W ceramic heater. The rest can be ordered.
+- **Still to choose:** 5-port network switch, 80 mm 12 V fan with 4-pin plug, RCBO, main switch, and an alarm thermometer or a home-made heat alarm.
+- **Home-made or already there:** cable with Dupont connectors, two 4.7 kΩ resistors, DIN rail adapter for the 24 V supply, terrarium thermostat as cut-out.
+- **Worth adding:** a spare basking bulb, € 18.99 *.
+
 ## Notes
 - **Supplies:** the 24 V one feeds only the bars and the strip, 120 W at most. The 12 V one feeds the controller and the fan. The 12 V one can be turned from 10.8 to 13.8 V: set it to 12 V before connecting the controller.
 - **24 V supply:** set the 115/230 V switch to **230 V** before the first power-up. It goes on a home-made DIN rail adapter: keep the ventilation holes free, earth the metal case, and cover the 230 V terminals.
