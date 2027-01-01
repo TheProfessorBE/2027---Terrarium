@@ -62,7 +62,7 @@ The [build guide](build-plan/build-guide.pdf) has the full text, the shopping li
 |---|---|
 | Basking | One 75 W halogen spot at the left end, dimmed by an ESP32. Target 40 to 46 °C on the stone |
 | Night | One 100 W ceramic heater. By estimate it holds 21 °C in a 15 °C room with the fan slow, but not 24 °C |
-| UVB and daylight | 24 W T5 UVB kit and a 34 W LED bar, on a day rhythm from the ESP32 |
+| UVB and daylight | 24 W T5 UVB kit and three 15 W LED bars (2 cold, 1 warm), on a day rhythm from the ESP32 |
 | Air | In low on the right through three 80 mm holes, out high at the back through an 80 mm fan |
 | Safety | A separate over-temperature cut-out switches off both heat lamps, without help from the ESP32 |
 

@@ -18,11 +18,11 @@ Decided on 1 January 2027, for a bearded dragon. Nothing has been bought or test
 | PT1000 module, 4 channels, RS485, DIN rail, −40 to 220 °C | Main temperatures | Chosen, questions for the seller |
 | 2 × PT1000 probe + 1 spare, 3 to 4 mm thick | Basking stone, cool end | To find |
 | 2 × SHT30 probe, RS485, waterproof, loose wires | Humidity and air temperature | Chosen, check supply voltage |
-| 2 × Finder 38.51.7.024.0050, 24 V DC | UVB on/off, LED bar on/off | Chosen |
-| MOSFET module, 2 channels, 24 V, 5 A, works fully on 3.3 V | Dimming the LED strips, and the LED bar if it runs on 24 V | To find |
-| LED bar that can be dimmed, preferably 24 V | Daylight | To find |
+| Finder 38.51.7.024.0050, 24 V DC, plus a spare | UVB on/off | Chosen |
+| 3 × TinyTronics 001958 MOSFET module, 5 to 36 V, 15 A | Dimming: cold bars, warm bar, strips behind the walnut | In stock at home |
+| LEDmegastore 3086 LED bar, 1 m, 15 W, 24 V, IP65: **2 × cold 6000 K and 1 × warm 3000 K**, € 19.17 each | Daylight, 3000 lumens together | [Chosen](https://ledmegastore.nl/overige/3086-1m-15w-alu-profiel-24v-dc-ip65-waterdicht-met-stekker.html) |
 | Over-temperature cut-out with manual reset, and a mechanical contactor | Safety | To find |
-| 24 V supply, and 12 V for the fan | Box | To find |
+| 24 V supply of 150 W, and 12 V for the fan | LED 90 W plus the controls | To find. Mean Well HDR-150-24 is a candidate |
 | RCBO 30 mA, lockable main switch | Safety | To find |
 | Rechargeable 1220 cell (not a CR1220) | Clock of the controller | To find |
 | Thermometer with its own alarm | Warns when everything else is down | To find |
@@ -33,12 +33,15 @@ Decided on 1 January 2027, for a bearded dragon. Nothing has been bought or test
 | Basking lamp, halogen | 75 W | ESP → network cable → Shelly channel 1 |
 | Ceramic heater | 100 W | ESP → network cable → Shelly channel 2 |
 | UVB | 24 to 39 W | ESP output 1 → 24 V relay. On/off only, never dimmed |
-| LED bar | about 40 W | ESP output 2 → 24 V relay for off, and PWM on GPIO47 through the MOSFET module |
+| 2 cold LED bars | 30 W, 1.25 A | PWM on GPIO47 → MOSFET module |
+| 1 warm LED bar | 15 W, 0.63 A | PWM on GPIO44 → MOSFET module |
 | LED strips behind the walnut | about 45 W | PWM on GPIO1 through the MOSFET module |
 | Fan, 12 V, 4-pin | about 1 W | PWM on GPIO48. Must run at full speed without a signal |
 
 - The ESP outputs switch to 0 V: +24 V → relay coil → output. Up to 500 mA each. They are too slow for dimming.
-- GPIO47 and GPIO48 are only free without an SD card.
+- GPIO47 and GPIO48 are only free without an SD card. If GPIO44 does not reach a connector, put the three bars together on GPIO47.
+- PWM at 1 kHz. Every LED group has its own fuse.
+- The MOSFET modules switch the minus: connect the minus of the LEDs only to Vout−. Add 10 kΩ between Trig and GND if the module has none, so the LEDs stay off while the ESP starts.
 
 ## Order of the 230 V parts
 RCBO → main switch → contactor of the cut-out → Shelly → basking lamp and heater.
@@ -64,9 +67,9 @@ Set the addresses one device at a time. The sensor of the cut-out is separate: u
 | Heater by day | On below 22 °C at the cool end |
 | Heater at night | On below 17 °C for a healthy adult, 20 to 22 °C for a young or sick animal |
 | Cool end above 27 °C | Fan speeds up |
-| Above 29 °C | LED bar to half |
+| Above 29 °C | LED bars to half |
 | Above 31 °C | Basking lamp off, message |
-| LED bar | 07:30 to 19:30, with half an hour of fading at both ends |
+| LED bars | 07:30 to 19:30. In the morning the warm bar fades up first, then the cold ones. In the evening the other way round |
 | Basking lamp | 07:30 to 19:00 |
 | UVB | 08:30 to 18:30 |
 | Night | Completely dark |
@@ -107,7 +110,9 @@ These are estimates. Correct them after the test week.
 ## Open points
 - **Ceramic heater on the Shelly:** Shelly lists bulbs, halogen, LED and transformers, but not heaters. Electrically it is a simple 100 W resistance. Ask Shelly first. If they say no, use a Finder 38.81.7.024.8240 SSR on ESP output 3.
 - **Shelly in the box:** it allows at most 40 °C around it. Leave air around it.
-- **Free pins:** check in the Waveshare drawing that GPIO1, 47 and 48 are on a connector.
+- **Free pins:** check in the Waveshare drawing that GPIO1, 44, 47 and 48 are on a connector.
+- **MOSFET modules at 3.3 V:** the shop states 3.3 to 20 V and recommends 5 V or more. Run 2 A for 15 minutes. If the MOSFET gets hot, add a 3.3 to 5 V level shifter.
+- **LED bars:** colour rendering is not stated. Look at the colours over sand and wood before fixing them under the lid.
 - **PT1000 module:** supply voltage, 2-wire or 3-wire, and the value it gives when a sensor breaks.
 
 ## Sources
