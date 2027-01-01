@@ -77,7 +77,7 @@ Mains wiring is work for an electrician.
 ## Still open
 
 - **Sliding track for the front glass.** The search brief is in [`glass-track-spec.md`](build-plan/glass-track-spec.md).
-- **Lamps, heating, fan and control.** First choices are in the build guide. The search brief is in [`equipment-spec.md`](build-plan/equipment-spec.md).
+- **Lamps, heating, fan and control.** First choices are in the build guide. The search brief is in [`equipment-spec.md`](build-plan/equipment-spec.md). The control design is in [`control-plan.md`](build-plan/control-plan.md).
 
 ## What is in this repository
 
