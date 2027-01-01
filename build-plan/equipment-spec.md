@@ -33,7 +33,7 @@ The products named here come from an earlier search on dekammieshop.nl on 30 Dec
 | 6 | Daylight bars | 3 | **Chosen, do not search:** LEDmegastore 3086, 1 m, 15 W, 24 V, IP65, 2 × 6000 K and 1 × 3000 K | [€ 19.17 each](https://ledmegastore.nl/overige/3086-1m-15w-alu-profiel-24v-dc-ip65-waterdicht-met-stekker.html) |
 
 ### Control
-The control is designed: see [control-plan.md](control-plan.md). A KinCony B4 controller runs everything and a Shelly Pro Dimmer 2PM dims items 1 and 2. **Do not search for other controllers, dimmers, relays or SSRs.** Only these are still needed:
+The control is designed: see [control-plan.md](control-plan.md). A Waveshare ESP32-S3-ETH-8DI-8RO controller runs everything and a Shelly Pro Dimmer 2PM dims items 1 and 2. **Do not search for other controllers, dimmers, relays or SSRs.** Only these are still needed:
 
 | # | Item | Qty | Must have |
 |---|---|---|---|
