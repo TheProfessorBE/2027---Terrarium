@@ -18,10 +18,8 @@ Prices checked on 1 January 2027, before shipping. Nothing has been ordered.
 | 12 | MOSFET board for dimming the LEDs: 4 channels, 3 to 20 V in, 3.7 to 27 V out, brand JXRSKJ, pack of 2 | 1 pack | € 16.99 | Amazon, Prime. Search "PWM MOSFET Board 4 Channel JXRSKJ" |
 | 13 | Lamp fittings: Arcadia ceramic lamp holder **Pro** with bracket, E27, for items 1 and 2 | 2 | € 24.99 each, € 49.98 * | [De Kammieshop](https://www.dekammieshop.nl/en/arcadia-ceramic-lamp-holder-plus-bracket-pro) |
 | 14 | Lamp cages: Arcadia heat lamp cage, 120 × 220 mm, for items 1 and 2 | 2 | € 21.69 each, € 43.38 * | [De Kammieshop](https://www.dekammieshop.nl/arcadia-heat-lamp-cage) |
-| 15 | Breakout: **IDC-30** (2 × 15), 2.54 mm, screw terminals, DIN rail, Electronics-Salon | 1 | Price to fill in | Amazon. Search "Electronics-Salon IDC-30 DIN rail" |
-| 16 | Ribbon cable: **IDC 30 pins**, 2.54 mm, female connectors on both ends, 30 cm | 1 | Price to fill in | Amazon. Search "IDC 30 pin ribbon cable 2.54 mm female" |
 
-**Total: € 410.86**, without the controller, 24 V supply, breakout and ribbon cable, before shipping and import costs.
+**Total: € 410.86**, without the controller and the 24 V supply, before shipping and import costs.
 
 ## Notes
 - **Supplies:** the 24 V one feeds only the bars and the strip, 120 W at most. The 12 V one feeds the controller and the fan. The 12 V one can be turned from 10.8 to 13.8 V: set it to 12 V before connecting the controller.

@@ -13,8 +13,8 @@ Simplified on 1 January 2027, for a bearded dragon. Nothing has been bought or t
 | Part | For | Status |
 |---|---|---|
 | [Waveshare ESP32-S3-ETH-8DI-8RO](https://docs.waveshare.com/ESP32-S3-ETH-8DI-8RO), SKU 31130 | Controller, DIN rail. Not the POE or the -C version | Chosen |
-| IDC-30 ribbon cable, 30 cm, and IDC-30 breakout with screw terminals for DIN rail, both 2.54 mm | Brings the internal header of the controller out | Chosen, see the [shopping list](shopping-list-control.md) |
-| 2 resistors of 4.7 kΩ | Pull-ups to 3.3 V on IO48 and IO3, at the breakout | To find |
+| Home-made cable with female Dupont connectors, to normal DIN rail terminals | Brings header pins 17 to 28 of the controller out | Own work |
+| 2 resistors of 4.7 kΩ | Pull-ups to 3.3 V on IO48 and IO3, at the terminals | To find |
 | Shelly Pro Dimmer 2PM, € 55.99 | Basking lamp and ceramic heater, 200 W per channel | Chosen, see open points |
 | Small 5-port network switch | Controller, Shelly and home network | To find |
 | 3 × DS18B20, waterproof, cable of 2 m, plus 2 spare | Basking stone, cool end, warm end | Chosen, see the [shopping list](shopping-list-control.md) |
@@ -55,8 +55,8 @@ Spare: relays 2 to 8 and the 8 digital inputs. No spare GPIO. An I2C humidity se
 | 25 | IO2, warm bar | 26 | IO47, fan |
 | 27 | IO3, humidity | 28 | IO48, temperature |
 
-- A 28-pin cable is hard to find, so use a **30-pin** one. Let the two empty holes stick out past pins 27 and 28: then the numbers on the breakout are the same as on the header. Check first that the connector fits there.
-- Before connecting anything, measure the breakout: 3.3 V on 17 and 18, 5 V on 2 and 4, GND on 19 and 20.
+- **Home-made cable:** female Dupont connectors on pins 17 to 28, ferrules and normal DIN rail terminals at the other end. One 2 × 6 housing holds better than loose plugs. Mark pin 17, because it also fits the wrong way round. Label every wire with its pin number.
+- Before connecting anything, measure at the terminals: 3.3 V on 17 and 18, GND on 19 and 20.
 - Lead the cable out on the low-voltage side, away from the relay terminals.
 - Leave the SD slot empty: IO47 and IO48 are shared with it.
 
@@ -65,7 +65,7 @@ Spare: relays 2 to 8 and the 8 digital inputs. No spare GPIO. An I2C humidity se
 - **MOSFET board:** at most 27 V. Measure the 24 V supply before connecting. Check the + and − marks on the outputs on the board itself.
 - **Ground:** connect the GND of the controller to the input ground of the MOSFET board. The fan shares the 12 V supply with the controller.
 - **Fan:** must run at full speed without a signal. Check this while the controller starts.
-- **Sensors:** use three wires each (3V3, IO48, GND). Each data wire needs a 4.7 kΩ pull-up to 3.3 V at the breakout.
+- **Sensors:** use three wires each (3V3, IO48, GND). Each data wire needs a 4.7 kΩ pull-up to 3.3 V at the terminals.
 
 ## Order of the 230 V parts
 RCBO → main switch → over-temperature cut-out → Shelly → basking lamp and heater.
@@ -148,8 +148,8 @@ These are estimates. Correct them after the test week.
 ## Open points
 - **Ceramic heater on the Shelly:** Shelly lists bulbs, halogen, LED and transformers, but not heaters. Electrically it is a simple 100 W resistance. Ask Shelly first. If they say no, switch it on and off with relay 2 of the controller, still behind the cut-out. That relay does not switch off by itself when the ESP hangs, so then the cut-out is the only backup.
 - **Shelly in the box:** it allows at most 40 °C around it. Leave air around it.
-- **Relays of the controller:** rated 250 V, 10 A. To keep 230 V out of the case that the ribbon cable runs into, let relay 1 switch a small DIN relay for the UVB.
-- **Ribbon cable:** the pitch of 2.54 mm follows from the photos, Waveshare does not state it. Measure before buying the cable.
+- **Relays of the controller:** rated 250 V, 10 A. To keep 230 V out of the case that the signal cable runs into, let relay 1 switch a small DIN relay for the UVB.
+- **Header pitch:** 2.54 mm follows from the photos, Waveshare does not state it. Measure it before making the cable.
 - **MOSFET board:** the seller gives no wiring diagram. Test one board before building it in: 3.3 V on an input, 3 A on the output, 15 minutes at full and at half power. Warm is fine, too hot to touch is not.
 - **LED bars:** colour rendering is not stated. Look at the colours over sand and wood before fixing them under the lid.
 
