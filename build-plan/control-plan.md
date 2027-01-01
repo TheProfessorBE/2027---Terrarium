@@ -94,7 +94,7 @@ These are estimates. Correct them after the test week.
 |---|---|
 | Wi-Fi, router, internet | Everything keeps working |
 | Proxmox or Home Assistant | Everything keeps working with the last setpoints, no graphs or messages |
-| Switch in the box, or the KinCony | Shelly turns lamp and heater off after 60 seconds |
+| Switch in the box, or the KinCony | Shelly turns lamp and heater off within 5 minutes |
 | Temperature sensor | The lamp or heater it controls goes off, message |
 | Humidity sensor | Message only, nothing goes off |
 | Shelly | No lamp **and** no heater. The separate alarm warns |
@@ -104,7 +104,8 @@ These are estimates. Correct them after the test week.
 **Shelly**
 - Network cable, fixed IP address in the device itself, cloud off
 - After a power cut: **off**, on both channels
-- Every command from the ESP carries `toggle_after=60`; the ESP repeats it every 20 seconds
+- Every command from the ESP carries `toggle_after=300`; the ESP repeats it every 20 seconds
+- Auto-off in the Shelly itself: 300 seconds, on both channels. Check that the repeated commands restart this timer: the lamp must stay on for 15 minutes without blinking. If not, turn auto-off off and keep only `toggle_after`
 - Plug the network cable in or out only with the power off
 
 **KinCony (ESPHome)**
@@ -118,7 +119,7 @@ These are estimates. Correct them after the test week.
 
 ## Test before the animal moves in
 1. Unplug the home network, then switch the whole box off and on. The schedule must carry on and the stone must reach 42 °C.
-2. Unplug the KinCony from the switch in the box. Lamp and heater must go off within a minute.
+2. Unplug the KinCony from the switch in the box. Lamp and heater must go off within 5 minutes.
 3. Disconnect each sensor in turn. The matching lamp or heater must go off.
 4. Warm up the sensor of the cut-out. Both must go off. After cooling down, the Shelly must start with both channels off until the KinCony switches them on again.
    Then run lamp and heater at full power for a few hours, while watching: note the stone temperature and whether the cool end ever reaches 35 °C.
