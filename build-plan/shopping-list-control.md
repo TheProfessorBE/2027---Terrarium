@@ -7,7 +7,7 @@ Prices checked on 1 January 2027, before shipping. Nothing has been ordered.
 | 1 | Basking light: Arcadia Halogen Basking Spot, **choose 75 W** | 1 | € 20.49 | [Pets Place](https://www.petsplace.nl/arcadia-halogen-basking-spot-verwarming-m-844046003836-pps) |
 | 2 | Ceramic heater: Arcadia, **choose 100 W**, E27 | 1 | € 20.49 | [Pets Place](https://www.petsplace.nl/arcadia-keramische-warmtelamp-verwarming-m-844046014719-pps) |
 | 3 | Controller: KinCony B4 | 1 | $ 90.00 | [KinCony](https://shop.kincony.com/products/esp32-smart-controller-b4-4ch-relay) |
-| 4 | Dimmer: Shelly Pro Dimmer 2PM, SPDM-002PE01EU | 1 | € 76.29 | [Zelektro](https://www.zelektro.be/pro-dimmer-2pm-slimme-dubbele-din-rail-dimmer-met-energiemeting-2x200w.html) |
+| 4 | Dimmer: Shelly Pro Dimmer 2PM, Wi-Fi and LAN. Choose style **2PM** | 1 | € 55.99 | [Amazon](https://www.amazon.com.be/dp/B0CV843RRW) |
 | 5 | Temperature sensors: DS18B20, waterproof, 3 m | 4 (1 spare) | € 5.95 each, € 23.80 | [Elektronica voor jou](https://elektronicavoorjou.nl/product/ds18b20-waterdichte-temperatuur-sensor-3m/) |
 | 6 | Humidity sensor: AM2302 (DHT22 in a housing, with wires) | 1 | € 9.95 | [Elektronica voor jou](https://elektronicavoorjou.nl/product/am2302-temperatuur-vochtigheid/) |
 | 7 | 24 V supply: Mean Well **LRS-150-24**, 156 W. Sold as "KingLed - MeanWell Power Supply LRS-150-24", code 1987 | 1 | Price to fill in | Amazon. Search "KingLed MeanWell LRS-150-24" |
@@ -17,7 +17,7 @@ Prices checked on 1 January 2027, before shipping. Nothing has been ordered.
 | 11 | 12 V supply: Mean Well **HDR-30-12**, DIN rail | 1 | € 16.94 | [Sander Vunderink](https://www.sandervunderink.nl/mean-well-voeding-150w-24v-dc.html) |
 | 12 | MOSFET board for dimming the LEDs: 4 channels, 3 to 20 V in, 3.7 to 27 V out, brand JXRSKJ, pack of 2 | 1 pack | € 16.99 | Amazon, Prime. Search "PWM MOSFET Board 4 Channel JXRSKJ" |
 
-**Total: € 339.93 plus $ 90.00**, without the 24 V supply, before shipping and import costs.
+**Total: € 319.63 plus $ 90.00**, without the 24 V supply, before shipping and import costs.
 
 ## Notes
 - **Supplies:** the 24 V one feeds only the bars and the strip, 120 W at most. The 12 V one feeds the KinCony and the fan. Delivery of the 12 V one to Belgium is not checked.

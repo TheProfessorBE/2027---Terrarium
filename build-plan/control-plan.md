@@ -13,7 +13,7 @@ Simplified on 1 January 2027, for a bearded dragon. Nothing has been bought or t
 | Part | For | Status |
 |---|---|---|
 | [KinCony B4](https://shop.kincony.com/products/esp32-smart-controller-b4-4ch-relay), $ 90 plus shipping | Controller, DIN rail | Chosen |
-| Shelly Pro Dimmer 2PM, € 76.29 | Basking lamp and ceramic heater, 200 W per channel | Chosen, see open points |
+| Shelly Pro Dimmer 2PM, € 55.99 | Basking lamp and ceramic heater, 200 W per channel | Chosen, see open points |
 | Small 5-port network switch | KinCony, Shelly and home network | To find |
 | 3 × DS18B20, waterproof, cable of 3 m, plus 1 spare | Basking stone, cool end, warm end | Chosen, see the [shopping list](shopping-list-control.md) |
 | MOSFET board, 4 channels with optocouplers, 3 to 20 V in, up to 27 V out | Dimming the LEDs | Chosen, see the [shopping list](shopping-list-control.md) |
