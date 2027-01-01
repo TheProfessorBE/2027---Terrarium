@@ -13,9 +13,9 @@ Simplified on 1 January 2027, for a bearded dragon. Nothing has been bought or t
 | Part | For | Status |
 |---|---|---|
 | [KinCony B4](https://shop.kincony.com/products/esp32-smart-controller-b4-4ch-relay), $ 90 plus shipping | Controller, DIN rail | Chosen |
-| Shelly Pro Dimmer 2PM, € 85.90 | Basking lamp and ceramic heater, 200 W per channel | Chosen, see open points |
+| Shelly Pro Dimmer 2PM, € 76.29 | Basking lamp and ceramic heater, 200 W per channel | Chosen, see open points |
 | Small 5-port network switch | KinCony, Shelly and home network | To find |
-| 3 × DS18B20, waterproof, cable of 2 to 3 m | Basking stone, cool end, warm end | To find |
+| 3 × DS18B20, waterproof, cable of 3 m, plus 1 spare | Basking stone, cool end, warm end | Chosen, see the [shopping list](shopping-list-control.md) |
 | 3 × TinyTronics 001958 MOSFET module, 5 to 36 V, 15 A | Dimming the LEDs | In stock at home |
 | [LEDmegastore 3086](https://ledmegastore.nl/overige/3086-1m-15w-alu-profiel-24v-dc-ip65-waterdicht-met-stekker.html) LED bar, 1 m, 15 W, 24 V: **2 × cold 6000 K and 1 × warm 3000 K**, € 19.17 each | Daylight, 3000 lumens together | Chosen |
 | Over-temperature cut-out with manual reset | Safety | To find |
@@ -24,7 +24,7 @@ Simplified on 1 January 2027, for a bearded dragon. Nothing has been bought or t
 | RCBO 30 mA, lockable main switch | Safety | To find |
 | Battery for the clock of the KinCony | Right time after a power cut | Check the type on the board |
 | Thermometer with its own alarm | Warns when everything else is down | To find |
-| Simple hygrometer | Humidity, 30 to 40 % | To find |
+| AM2302 humidity sensor (wired DHT22) | Humidity, 30 to 40 % | Chosen, see the [shopping list](shopping-list-control.md) |
 
 ## What controls what
 | Load | Power | Path |
@@ -37,8 +37,9 @@ Simplified on 1 January 2027, for a bearded dragon. Nothing has been bought or t
 | LED strips behind the walnut | about 45 W, 1.9 A | IO21 → MOSFET module |
 | Fan, 12 V, 4-pin | about 1 W | IO47, 25 kHz |
 | 3 × DS18B20 | | IO48, all three on the same wire |
+| AM2302 humidity sensor | | IO17, on its own. It cannot share the wire of the DS18B20 |
 
-Spare: IO17, IO40 and relays 2 to 4.
+Spare: IO40 and relays 2 to 4.
 
 - **Supply:** give the KinCony 12 V. The shop says 12 to 24 V, but the case says 12 V.
 - **LEDs:** PWM at 1 kHz, a fuse per group. The MOSFET modules switch the minus, so connect the minus of the LEDs only to Vout−.
@@ -60,6 +61,8 @@ The lamp and heater draw less than 1 A together. The cut-out may switch them dir
 | 1 | In a groove in the basking stone | Basking lamp |
 | 2 | Cool end, in the shade, 10 cm above the soil | Ceramic heater, fan |
 | 3 | Warm end, in the shade | Extra check |
+
+The humidity sensor hangs at the cool end, in the shade. It only measures and warns, it controls nothing.
 
 Every DS18B20 has its own number. Read it before building the sensor in, and label the cable.
 
@@ -93,6 +96,7 @@ These are estimates. Correct them after the test week.
 | Proxmox or Home Assistant | Everything keeps working with the last setpoints, no graphs or messages |
 | Switch in the box, or the KinCony | Shelly turns lamp and heater off after 60 seconds |
 | Temperature sensor | The lamp or heater it controls goes off, message |
+| Humidity sensor | Message only, nothing goes off |
 | Shelly | No lamp **and** no heater. The separate alarm warns |
 | Lamp or heater stuck on | The cut-out switches both off, reset by hand |
 

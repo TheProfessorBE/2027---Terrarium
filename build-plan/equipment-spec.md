@@ -38,14 +38,14 @@ The control is designed: see [control-plan.md](control-plan.md). A KinCony B4 co
 | # | Item | Qty | Must have |
 |---|---|---|---|
 | 7 | Network switch | 1 | 5 ports, 100 Mbit/s is enough, supply 12 V or 24 V DC, DIN rail preferred, no fan |
-| 8 | DS18B20 temperature sensors | 3, plus 1 spare | Genuine Maxim / Analog Devices chip if possible, waterproof stainless steel tip, **three wires**, cable of 2 to 3 m, silicone or PTFE preferred |
+| 8 | DS18B20 temperature sensors | 3, plus 1 spare | **Chosen**, see [shopping-list-control.md](shopping-list-control.md). Do not search |
 | 9 | Over-temperature cut-out | 1 | Works without the controller: own sensor, **manual reset**, settable somewhere from 45 to 70 °C, opens when its sensor fails if possible. Contact for 230 V that may switch a 75 W halogen lamp and a 100 W heater directly |
 | 10 | Contactor | 1 | **Only if item 9 may not switch the lamps directly.** Mechanical, DIN rail, 2 pole, 20 A or more, silent |
 | 11 | MOSFET dimmer modules | 3 | **Already owned, do not search:** TinyTronics 001958 |
 | 12 | Residual-current breaker | 1 | DIN rail, 30 mA, type A, with overcurrent protection (RCBO) |
 | 13 | Thermometer with alarm | 1 | Independent of the controller, 2 or more remote sensors, alarm for too hot and too cold. A phone message is a plus |
 | 27 | Main switch | 1 | DIN rail, 2 pole, lockable |
-| 28 | Hygrometer | 1 | Simple, readable from outside, remote sensor preferred |
+| 28 | Humidity sensor, AM2302 | 1 | **Chosen**, see [shopping-list-control.md](shopping-list-control.md). Do not search |
 
 ### Air
 | # | Item | Qty | Must have | Starting point |
