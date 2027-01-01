@@ -41,7 +41,7 @@ The control is designed: see [control-plan.md](control-plan.md). A KinCony B4 co
 | 8 | DS18B20 temperature sensors | 3, plus 1 spare | **Chosen**, see [shopping-list-control.md](shopping-list-control.md). Do not search |
 | 9 | Over-temperature cut-out | 1 | Works without the controller: own sensor, **manual reset**, settable somewhere from 45 to 70 °C, opens when its sensor fails if possible. Contact for 230 V that may switch a 75 W halogen lamp and a 100 W heater directly |
 | 10 | Contactor | 1 | **Only if item 9 may not switch the lamps directly.** Mechanical, DIN rail, 2 pole, 20 A or more, silent |
-| 11 | MOSFET dimmer modules | 3 | **Already owned, do not search:** TinyTronics 001958 |
+| 11 | MOSFET board, 4 channels | 1 pack of 2 | **Chosen**, see [shopping-list-control.md](shopping-list-control.md). Do not search |
 | 12 | Residual-current breaker | 1 | DIN rail, 30 mA, type A, with overcurrent protection (RCBO) |
 | 13 | Thermometer with alarm | 1 | Independent of the controller, 2 or more remote sensors, alarm for too hot and too cold. A phone message is a plus |
 | 27 | Main switch | 1 | DIN rail, 2 pole, lockable |
@@ -51,7 +51,7 @@ The control is designed: see [control-plan.md](control-plan.md). A KinCony B4 co
 | # | Item | Qty | Must have | Starting point |
 |---|---|---|---|---|
 | 14 | Fan | 1 | 80 × 80 × 25 mm, 12 V, screw holes 71.5 mm apart, quiet (under 20 dB(A)), made for running non-stop | Noctua NF-A8 PWM |
-| 15 | 12 V supply | 1 | From 230 V, DIN rail, about 25 W, for the controller and the fan. The controller sets the fan speed by PWM, so item 14 needs a 4-pin plug and must run at full speed without a signal | |
+| 15 | 12 V supply, Mean Well HDR-30-12 | 1 | **Chosen**, see [shopping-list-control.md](shopping-list-control.md). Do not search. Item 14 needs a 4-pin plug and must run at full speed without a signal | |
 | 16 | Fan grille | 2 | For an 80 mm fan, black, metal | |
 | 17 | Round vent grille | 3 | For a hole of 80 mm, black, at most 105 mm outside | |
 | 18 | Fine stainless mesh | 1 | About 1 mm openings, enough for four pieces of 120 × 120 mm | |
@@ -59,7 +59,7 @@ The control is designed: see [control-plan.md](control-plan.md). A KinCony B4 co
 ### Glow behind and below the tank
 | # | Item | Qty | Must have |
 |---|---|---|---|
-| 19 | LED strip, COB, 24 V, 3000 K, 10 W/m, IP65 | 5 m | **Chosen**, see [shopping-list-control.md](shopping-list-control.md). Do not search |
+| 19 | LED strip, COB, 24 V, 2900 K, IP68, 10 mm wide | 5 m | **Chosen**, see [shopping-list-control.md](shopping-list-control.md). Do not search |
 | 20 | Aluminium profile with milky cover | 4.5 m | Fits item 19, low and narrow |
 | 21 | 24 V supply, Mean Well HDR-150-24 | 1 | **Chosen**, see [shopping-list-control.md](shopping-list-control.md). Do not search |
 | 22 | (included in item 11) | | |

@@ -16,11 +16,11 @@ Simplified on 1 January 2027, for a bearded dragon. Nothing has been bought or t
 | Shelly Pro Dimmer 2PM, € 76.29 | Basking lamp and ceramic heater, 200 W per channel | Chosen, see open points |
 | Small 5-port network switch | KinCony, Shelly and home network | To find |
 | 3 × DS18B20, waterproof, cable of 3 m, plus 1 spare | Basking stone, cool end, warm end | Chosen, see the [shopping list](shopping-list-control.md) |
-| 3 × TinyTronics 001958 MOSFET module, 5 to 36 V, 15 A | Dimming the LEDs | In stock at home |
+| MOSFET board, 4 channels with optocouplers, 3 to 20 V in, up to 27 V out | Dimming the LEDs | Chosen, see the [shopping list](shopping-list-control.md) |
 | [LEDmegastore 3086](https://ledmegastore.nl/overige/3086-1m-15w-alu-profiel-24v-dc-ip65-waterdicht-met-stekker.html) LED bar, 1 m, 15 W, 24 V: **2 × cold 6000 K and 1 × warm 3000 K**, € 19.17 each | Daylight, 3000 lumens together | Chosen |
 | Over-temperature cut-out with manual reset | Safety | To find |
-| 24 V supply, Mean Well HDR-150-24, 150 W | LEDs, 90 W | Chosen, see the [shopping list](shopping-list-control.md) |
-| 12 V supply, about 25 W | KinCony and fan | To find |
+| 24 V supply, Mean Well HDR-150-24, 150 W | LEDs, 120 W at most | Chosen, see the [shopping list](shopping-list-control.md) |
+| 12 V supply, Mean Well HDR-30-12 | KinCony and fan | Chosen, see the [shopping list](shopping-list-control.md) |
 | RCBO 30 mA, lockable main switch | Safety | To find |
 | Battery for the clock of the KinCony | Right time after a power cut | Check the type on the board |
 | Thermometer with its own alarm | Warns when everything else is down | To find |
@@ -32,9 +32,9 @@ Simplified on 1 January 2027, for a bearded dragon. Nothing has been bought or t
 | Basking lamp, halogen | 75 W | KinCony → network cable → Shelly channel 1 |
 | Ceramic heater | 100 W | KinCony → network cable → Shelly channel 2 |
 | UVB | 24 to 39 W | KinCony relay 1. On/off only, never dimmed |
-| 2 cold LED bars | 30 W, 1.25 A | IO13 → MOSFET module |
-| 1 warm LED bar | 15 W, 0.63 A | IO14 → MOSFET module |
-| LED strips behind the walnut | about 45 W, 1.9 A | IO21 → MOSFET module |
+| 2 cold LED bars | 30 W, 1.25 A | IO13 → MOSFET board, channel 1 |
+| 1 warm LED bar | 15 W, 0.63 A | IO14 → MOSFET board, channel 2 |
+| LED strips behind the walnut | 54 to 75 W, up to 3.1 A | IO21 → MOSFET board, channel 3 |
 | Fan, 12 V, 4-pin | about 1 W | IO47, 25 kHz |
 | 3 × DS18B20 | | IO48, all three on the same wire |
 | AM2302 humidity sensor | | IO17, on its own. It cannot share the wire of the DS18B20 |
@@ -42,9 +42,9 @@ Simplified on 1 January 2027, for a bearded dragon. Nothing has been bought or t
 Spare: IO40 and relays 2 to 4.
 
 - **Supply:** give the KinCony 12 V. The shop says 12 to 24 V, but the case says 12 V.
-- **LEDs:** PWM at 1 kHz, a fuse per group. The MOSFET modules switch the minus, so connect the minus of the LEDs only to Vout−.
-- **LEDs off at start-up:** add 10 kΩ between Trig and GND if the module has none.
-- **Common ground:** connect the minus of the 12 V and 24 V supplies, or the MOSFET modules and the fan do not see the signal.
+- **LEDs:** PWM at **500 Hz**, because the optocouplers switch slowly. A fuse per group. Channel 4 is free, for splitting the strip if channel 3 gets too warm.
+- **MOSFET board:** at most 27 V. Measure the 24 V supply before connecting. Check the + and − marks on the outputs on the board itself.
+- **Ground:** connect the GND of the KinCony to the input ground of the MOSFET board. The fan shares the 12 V supply with the KinCony.
 - **Fan:** IO47 is pulled high on the board, so the fan starts at full speed.
 - **Sensors:** use three wires each (3V3, IO48, GND). The pull-up resistor is already on the board.
 
@@ -129,7 +129,7 @@ These are estimates. Correct them after the test week.
 - **Shelly in the box:** it allows at most 40 °C around it. Leave air around it.
 - **KinCony relays:** rated 250 V, 7 A. The CE declaration covers radio and interference, not electrical safety. To keep 230 V out of it, let relay 1 switch a small DIN relay for the UVB.
 - **KinCony switches on the front:** find out what the four toggle switches do before relying on the relays.
-- **MOSFET modules at 3.3 V:** the shop states 3.3 to 20 V and recommends 5 V or more. Run 2 A for 15 minutes. If the MOSFET gets hot, add a 3.3 to 5 V level shifter.
+- **MOSFET board:** the seller gives no wiring diagram. Test one board before building it in: 3.3 V on an input, 3 A on the output, 15 minutes at full and at half power. Warm is fine, too hot to touch is not.
 - **LED bars:** colour rendering is not stated. Look at the colours over sand and wood before fixing them under the lid.
 
 ## Sources

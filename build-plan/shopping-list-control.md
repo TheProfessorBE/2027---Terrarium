@@ -10,16 +10,19 @@ Prices checked on 1 January 2027, before shipping. Nothing has been ordered.
 | 4 | Dimmer: Shelly Pro Dimmer 2PM, SPDM-002PE01EU | 1 | € 76.29 | [Zelektro](https://www.zelektro.be/pro-dimmer-2pm-slimme-dubbele-din-rail-dimmer-met-energiemeting-2x200w.html) |
 | 5 | Temperature sensors: DS18B20, waterproof, 3 m | 4 (1 spare) | € 5.95 each, € 23.80 | [Elektronica voor jou](https://elektronicavoorjou.nl/product/ds18b20-waterdichte-temperatuur-sensor-3m/) |
 | 6 | Humidity sensor: AM2302 (DHT22 in a housing, with wires) | 1 | € 9.95 | [Elektronica voor jou](https://elektronicavoorjou.nl/product/am2302-temperatuur-vochtigheid/) |
-| 7 | 24 V supply: Mean Well HDR-150-24, 150 W, DIN rail | 1 | € 33.56 | [Solyd](https://www.solyd.be/nl/mew-meanwell-btt-hdr-150-24-hdr-150-24.html) |
-| 8 | LED strip for the glow: COB, 24 V, 3000 K, 10 W/m, IP65, 5 m | 1 roll | € 15.95 | [online-ledshop.be](https://online-ledshop.be/product/cob-led-strip-24v-50w-3000k-5m-ip65/) |
+| 7 | 24 V supply: Mean Well **HDR-150-24**, 150 W, DIN rail | 1 | € 39.93 | [Sander Vunderink](https://www.sandervunderink.nl/mean-well-voeding-150w-24v-dc.html) |
+| 8 | LED strip for the glow: COB, 24 V, 2900 K, IP68, 5 m | 1 roll | € 21.01 | [LEDmegastore](https://ledmegastore.nl/waterdichte-enkelkleurige-led-strips-12v-24v/12290-5m-15w-m-cob-led-strip-24v-dc-ip68-240-led-s-per-meter-cob-led-3-jaar-garantie.html) |
 | 9 | LED bars for daylight: LEDmegastore 3086, 1 m, 15 W, 24 V. **2 × cold (Koud), 1 × warm (Warm)** | 3 | € 19.17 each, € 57.51 | [LEDmegastore](https://ledmegastore.nl/overige/3086-1m-15w-alu-profiel-24v-dc-ip65-waterdicht-met-stekker.html) |
 | 10 | UVB kit: Arcadia ProT5, **12 %**, 24 W, 57 cm, with tube, reflector and ballast | 1 | € 76.46 | [Reptika](https://reptika.nl/products/arcadia-pro-t5-uvb-kit-12-uv-lamp-24w) |
+| 11 | 12 V supply: Mean Well **HDR-30-12**, DIN rail | 1 | € 16.94 | [Sander Vunderink](https://www.sandervunderink.nl/mean-well-voeding-150w-24v-dc.html) |
+| 12 | MOSFET board for dimming the LEDs: 4 channels, 3 to 20 V in, 3.7 to 27 V out, brand JXRSKJ, pack of 2 | 1 pack | € 16.99 | Amazon, Prime. Search "PWM MOSFET Board 4 Channel JXRSKJ" |
 
-**Total: € 334.50 plus $ 90.00**, before shipping and import costs.
+**Total: € 379.86 plus $ 90.00**, before shipping and import costs.
 
 ## Notes
-- **24 V supply:** feeds only the bars and the strip, about 90 W. The KinCony and the fan need a separate 12 V supply, which is not on this list yet.
-- **LED strip:** the roll covers the back (about 2.5 m) and the base (about 2 m). It can be cut every 3 cm. Seal the cut ends again. The page says "in stock" but also "available from week 32", so check before ordering.
+- **Supplies:** the 24 V one feeds only the bars and the strip, 120 W at most. The 12 V one feeds the KinCony and the fan. Same shop, so one order. Delivery to Belgium is not checked.
+- **MOSFET board:** two boards in the pack, one is spare. It takes at most 27 V, so measure the 24 V supply before connecting: it can be turned up to 29 V.
+- **LED strip:** the roll covers the back (about 2.5 m) and the base (about 2 m). It can be cut every 5 cm. Seal the cut ends again. The page gives both 12 and 15 W per metre.
 - **UVB kit:** pre-order, about 5 working days. On/off only, never dim it. Replace the tube every 12 months.
 - **Shelly:** ask Shelly about the 100 W ceramic heater before ordering. Do not buy the "Wave" version, that one is Z-Wave.
 - **Humidity sensor:** it uses one data wire, but not the same language as the DS18B20. It goes on its own terminal, **IO17**. The DS18B20 sensors stay together on IO48.
