@@ -10,7 +10,7 @@ Prices checked on 1 January 2027, before shipping. Nothing has been ordered.
 | 4 | Dimmer: Shelly Pro Dimmer 2PM, Wi-Fi and LAN. Choose style **2PM** | 1 | € 55.99 | [Amazon](https://www.amazon.com.be/dp/B0CV843RRW) |
 | 5 | Temperature sensors: DS18B20, waterproof, 2 m, brand JOYXYTOP, pack of 5 | 1 pack (2 spare) | € 11.30 | [Amazon](https://www.amazon.com.be/dp/B0HG8Y9X45) |
 | 6 | Humidity sensor: DHT22 / AM2302 with cable, brand Andymoro, pack of 3 | 1 pack (2 spare) | € 9.38 | [Amazon](https://www.amazon.com.be/dp/B0HJHDHS2K) |
-| 7 | 24 V supply: Mean Well **LRS-150-24**, 156 W. Sold as "KingLed - MeanWell Power Supply LRS-150-24", code 1987 | 1 | Price to fill in | Amazon. Search "KingLed MeanWell LRS-150-24" |
+| 7 | 24 V supply: Mean Well **LRS-150-24**, 156 W. Sold as "KingLed - MeanWell Power Supply LRS-150-24", code 1987 | 1 | € 25.00 | Amazon. Search "KingLed MeanWell LRS-150-24" |
 | 8 | LED strip for the glow: COB, 24 V, 2900 K, IP68, 5 m | 1 roll | € 21.01 | [LEDmegastore](https://ledmegastore.nl/waterdichte-enkelkleurige-led-strips-12v-24v/12290-5m-15w-m-cob-led-strip-24v-dc-ip68-240-led-s-per-meter-cob-led-3-jaar-garantie.html) |
 | 9 | LED bars for daylight: LEDmegastore 3086, 1 m, 15 W, 24 V. **2 × cold (Koud), 1 × warm (Warm)** | 3 | € 19.17 each, € 57.51 | [LEDmegastore](https://ledmegastore.nl/overige/3086-1m-15w-alu-profiel-24v-dc-ip65-waterdicht-met-stekker.html) |
 | 10 | UVB kit: Arcadia ProT5, **12 %**, 24 W, with tube, reflector and ballast | 1 | € 89.98 * | [De Kammieshop](https://www.dekammieshop.nl/arcadia-24w-pro-t5-uvb-kit-12percent-uv-lamp) |
@@ -19,7 +19,7 @@ Prices checked on 1 January 2027, before shipping. Nothing has been ordered.
 | 13 | Lamp fittings: Arcadia ceramic lamp holder **Pro** with bracket, E27, for items 1 and 2 | 2 | € 24.99 each, € 49.98 * | [De Kammieshop](https://www.dekammieshop.nl/en/arcadia-ceramic-lamp-holder-plus-bracket-pro) |
 | 14 | Lamp cages: Arcadia heat lamp cage, 120 × 220 mm, for items 1 and 2 | 2 | € 21.69 each, € 43.38 * | [De Kammieshop](https://www.dekammieshop.nl/arcadia-heat-lamp-cage) |
 
-**Total: about € 471 to 481**, without the 24 V supply, before shipping and import costs.
+**Total: about € 496 to 506**, before shipping and import costs.
 
 ## Notes
 - **Supplies:** the 24 V one feeds only the bars and the strip, 120 W at most. The 12 V one feeds the controller and the fan. The 12 V one can be turned from 10.8 to 13.8 V: set it to 12 V before connecting the controller.
