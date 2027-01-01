@@ -39,7 +39,7 @@ The control is designed: see [control-plan.md](control-plan.md). A KinCony B4 co
 |---|---|---|---|
 | 7 | Network switch | 1 | 5 ports, 100 Mbit/s is enough, supply 12 V or 24 V DC, DIN rail preferred, no fan |
 | 8 | DS18B20 temperature sensors | 3, plus 1 spare | **Chosen**, see [shopping-list-control.md](shopping-list-control.md). Do not search |
-| 9 | Over-temperature cut-out | 1 | Works without the controller: own sensor, **manual reset**, settable somewhere from 45 to 70 °C, opens when its sensor fails if possible. Contact for 230 V that may switch a 75 W halogen lamp and a 100 W heater directly |
+| 9 | Over-temperature cut-out | 1 | **Already there**: a separate on/off terrarium thermostat, set to 35 °C. Do not search |
 | 10 | Contactor | 1 | **Only if item 9 may not switch the lamps directly.** Mechanical, DIN rail, 2 pole, 20 A or more, silent |
 | 11 | MOSFET board, 4 channels | 1 pack of 2 | **Chosen**, see [shopping-list-control.md](shopping-list-control.md). Do not search |
 | 12 | Residual-current breaker | 1 | DIN rail, 30 mA, type A, with overcurrent protection (RCBO) |

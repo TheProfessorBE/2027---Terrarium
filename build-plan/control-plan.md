@@ -18,7 +18,7 @@ Simplified on 1 January 2027, for a bearded dragon. Nothing has been bought or t
 | 3 × DS18B20, waterproof, cable of 2 m, plus 2 spare | Basking stone, cool end, warm end | Chosen, see the [shopping list](shopping-list-control.md) |
 | MOSFET board, 4 channels with optocouplers, 3 to 20 V in, up to 27 V out | Dimming the LEDs | Chosen, see the [shopping list](shopping-list-control.md) |
 | [LEDmegastore 3086](https://ledmegastore.nl/overige/3086-1m-15w-alu-profiel-24v-dc-ip65-waterdicht-met-stekker.html) LED bar, 1 m, 15 W, 24 V: **2 × cold 6000 K and 1 × warm 3000 K**, € 19.17 each | Daylight, 3000 lumens together | Chosen |
-| Over-temperature cut-out with manual reset | Safety | To find |
+| Over-temperature cut-out: a separate terrarium thermostat, set to 35 °C at the cool end | Safety | Already there. Check that it is an on/off type |
 | 24 V supply, Mean Well LRS-150-24, 156 W, on a home-made DIN rail adapter | LEDs, 120 W at most | Chosen, see the [shopping list](shopping-list-control.md) |
 | 12 V supply, Mean Well HDR-30-12 | KinCony and fan | Chosen, see the [shopping list](shopping-list-control.md) |
 | RCBO 30 mA, lockable main switch | Safety | To find |
@@ -53,7 +53,7 @@ RCBO → main switch → over-temperature cut-out → Shelly → basking lamp an
 
 The UVB, supplies and controller branch off before the cut-out, so they keep working when it trips.
 
-The lamp and heater draw less than 1 A together. The cut-out may switch them directly if its contact is rated for 230 V and for lamps. If not, add a mechanical contactor.
+The lamp and heater draw less than 1 A together. The thermostat may switch them directly if its rating allows 175 W including a halogen lamp. It must be an **on/off** type: a dimming or pulse thermostat must not feed the Shelly.
 
 ## Sensors
 | Sensor | Place | Used for |
@@ -66,7 +66,7 @@ The humidity sensor hangs at the cool end, in the shade. It only measures and wa
 
 Every DS18B20 has its own number. Read it before building the sensor in, and label the cable.
 
-The sensor of the cut-out is separate: under the top, halfway between the two heat sources, about 54 cm from the left end.
+The cut-out has its own sensor: at the cool end, in the shade, not in the direct heat of the ceramic heater, and fixed so it cannot fall out of the tank.
 
 ## Settings to start with
 The ESP only accepts values inside the limits.
@@ -98,7 +98,7 @@ These are estimates. Correct them after the test week.
 | Temperature sensor | The lamp or heater it controls goes off, message |
 | Humidity sensor | Message only, nothing goes off |
 | Shelly | No lamp **and** no heater. The separate alarm warns |
-| Lamp or heater stuck on | The cut-out switches both off, reset by hand |
+| Lamp or heater stuck on | The cut-out switches both off when the cool end reaches 35 °C, and on again when it has cooled down. Home Assistant warns when the Shelly disappears |
 
 ## Must be set
 **Shelly**
@@ -120,7 +120,8 @@ These are estimates. Correct them after the test week.
 1. Unplug the home network, then switch the whole box off and on. The schedule must carry on and the stone must reach 42 °C.
 2. Unplug the KinCony from the switch in the box. Lamp and heater must go off within a minute.
 3. Disconnect each sensor in turn. The matching lamp or heater must go off.
-4. Warm up the sensor of the cut-out. Both must go off and stay off until the reset.
+4. Warm up the sensor of the cut-out. Both must go off. After cooling down, the Shelly must start with both channels off until the KinCony switches them on again.
+   Then run lamp and heater at full power for a few hours, while watching: note the stone temperature and whether the cool end ever reaches 35 °C.
 5. Type a setpoint outside the limits in Home Assistant. The ESP must refuse it.
 6. Run a full week and log the temperatures. Check the stone with an infrared thermometer.
 
